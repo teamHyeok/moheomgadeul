@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:고카프 킨텍스
+BEGIN:VEVENT
+UID:gocaf-kintex-day-20270521@camping.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270524
+SUMMARY:고카프 킨텍스
+DESCRIPTION:https://www.caf.co.kr/exhibition-info/2027-gocaf-kintex/\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gocaf-kintex-day-20271002@camping.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271005
+SUMMARY:고카프 킨텍스
+DESCRIPTION:https://www.caf.co.kr/exhibition-info/2027-gocaf-kintex/\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gocaf-kintex-day-20271126@camping.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271129
+SUMMARY:고카프 킨텍스
+DESCRIPTION:https://www.caf.co.kr/exhibition-info/2027-gocaf-kintex/\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
