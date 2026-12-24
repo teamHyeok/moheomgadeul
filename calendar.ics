@@ -54,10 +54,10 @@ DESCRIPTION:https://www.caf.co.kr/exhibition-info/\n날짜는 바뀔 수
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:gocaf-kintex-day-20270521@camping.gadeul
+UID:gocaf-kintex-day-20270514@camping.gadeul
 DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270521
-DTEND;VALUE=DATE:20270524
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
 SUMMARY:고카프 킨텍스
 DESCRIPTION:https://www.caf.co.kr/exhibition-info/2027-gocaf-kintex/\n날
  짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
