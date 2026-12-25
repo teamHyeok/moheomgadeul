@@ -61,6 +61,18 @@ DESCRIPTION:매월 1일\, 다음 달분\nhttps://munam.cheongju.go.kr/res
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hwamyung-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270101T090000
+DTEND;TZID=Asia/Seoul:20270101T093000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+SUMMARY:예약 시작: 화명오토캠핑장
+DESCRIPTION:매월 1~3일 추첨\, 다음 달분\nhttps://www.hwamyungcam
+ ping.com/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:samnak-open-every@camping.gadeul
 DTSTAMP:20261225T000000Z
 DTSTART;TZID=Asia/Seoul:20270101T110000
@@ -130,6 +142,18 @@ SUMMARY:예약 시작: 황방산 생태야영장
 DESCRIPTION:매월 6~8일 추첨\, 다음 달분\nhttps://camping.junggu.
  ulsan.kr/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
  하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:noeul-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270315T140000
+DTEND;TZID=Asia/Seoul:20270315T143000
+RRULE:FREQ=MONTHLY;BYMONTH=3,4,5,6,7,8,9,10;BYMONTHDAY=15
+SUMMARY:예약 시작: 노을캠핑장
+DESCRIPTION:매월 15일 오후 2시\, 다음 달분\nhttps://www.seoul.g
+ o.kr/storyw/campingjang/noel.do\n여는 날은 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

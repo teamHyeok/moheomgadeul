@@ -15,11 +15,11 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:cheonwangsan-open-every@camping.gadeul
 DTSTAMP:20261225T000000Z
-DTSTART;TZID=Asia/Seoul:20270110T100000
-DTEND;TZID=Asia/Seoul:20270110T103000
-RRULE:FREQ=MONTHLY;BYMONTHDAY=10
+DTSTART;TZID=Asia/Seoul:20270112T110000
+DTEND;TZID=Asia/Seoul:20270112T113000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=12
 SUMMARY:예약 시작: 천왕산가족캠핑장
-DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.seoul.
+DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
  go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
  요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT

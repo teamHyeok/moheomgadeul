@@ -494,19 +494,6 @@ DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:gangdong-open-every@camping.gadeul
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Asia/Seoul:20270105T100000
-DTEND;TZID=Asia/Seoul:20270105T103000
-RRULE:FREQ=MONTHLY;BYMONTHDAY=5
-SUMMARY:예약 시작: 강동그린웨이캠핑장
-DESCRIPTION:매월 5일 오전 10시\, 다음 달분\nhttps://camp.xticke
- t.kr/web/main?shopEncode=5f9422e223671b122a7f2c94f4e15c6f71cd1a49141314c
- f19adccb98162b5b0\n여는 날은 바뀔 수 있어요. 공식 안내를 
- 확인하세요.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:marino-open-every@camping.gadeul
 DTSTAMP:20261225T000000Z
 DTSTART;TZID=Asia/Seoul:20270105T140000
@@ -670,9 +657,10 @@ DTSTART;TZID=Asia/Seoul:20270110T140000
 DTEND;TZID=Asia/Seoul:20270110T143000
 RRULE:FREQ=MONTHLY;BYMONTHDAY=10
 SUMMARY:예약 시작: 우이동가족캠핑장
-DESCRIPTION:매월 10일 오후 2시\, 다음 달분\nhttps://tickets.int
- erpark.com/goods/21000833\n여는 날은 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+DESCRIPTION:매월 10일 오후 2시\, 다음 달분\nhttps://camp.xticke
+ t.kr/web/main?shopEncode=13896b8dd3600159017b0e96c5bd5be7df3236beaa12b8f
+ db7aa462bab916b2f\n여는 날은 바뀔 수 있어요. 공식 안내를 
+ 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -700,18 +688,6 @@ DESCRIPTION:매월 10일 오전 9시\, 다음 달분\nhttps://www.seoul.g
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:cheonwangsan-open-every@camping.gadeul
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Asia/Seoul:20270110T100000
-DTEND;TZID=Asia/Seoul:20270110T103000
-RRULE:FREQ=MONTHLY;BYMONTHDAY=10
-SUMMARY:예약 시작: 천왕산가족캠핑장
-DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.seoul.
- go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:topyeong-open-every@camping.gadeul
 DTSTAMP:20261225T000000Z
 DTSTART;TZID=Asia/Seoul:20270111T090000
@@ -733,6 +709,18 @@ SUMMARY:예약 시작: 킨텍스캠핑장
 DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
  .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내
  를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cheonwangsan-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270112T110000
+DTEND;TZID=Asia/Seoul:20270112T113000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=12
+SUMMARY:예약 시작: 천왕산가족캠핑장
+DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
+ go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -889,6 +877,19 @@ SUMMARY:예약 시작: 서귀포자연휴양림
 DESCRIPTION:수요일 오전 9시\, 6주 뒤까지\nhttps://www.foresttri
  p.go.kr/indvz/main.do?hmpgId=ID02030013\n여는 날은 바뀔 수 있어
  요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gangdong-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270205T100000
+DTEND;TZID=Asia/Seoul:20270205T103000
+RRULE:FREQ=MONTHLY;BYMONTH=2,3,4,5,6,7,8,9,10;BYMONTHDAY=5
+SUMMARY:예약 시작: 강동그린웨이캠핑장
+DESCRIPTION:매월 5일 오전 10시\, 다음 달분\nhttps://camp.xticke
+ t.kr/web/main?shopEncode=5f9422e223671b122a7f2c94f4e15c6f71cd1a49141314c
+ f19adccb98162b5b0\n여는 날은 바뀔 수 있어요. 공식 안내를 
+ 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

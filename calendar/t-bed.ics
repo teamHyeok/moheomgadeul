@@ -25,6 +25,30 @@ DESCRIPTION:매월 25일 오후 8시\, 다음 달분\nhttps://www.jeongeu
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:gosan-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20261228T090000
+DTEND;TZID=Asia/Seoul:20261228T093000
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:예약 시작: 고산 무궁화오토캠핑장
+DESCRIPTION:월요일 오전 9시\, 3주 뒤 한 주분\nhttps://www.fore
+ sttrip.go.kr/indvz/main.do?hmpgId=ID02030025\n여는 날은 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hwawangsan-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20261230T090000
+DTEND;TZID=Asia/Seoul:20261230T093000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:예약 시작: 화왕산자연휴양림
+DESCRIPTION:수요일 오전 9시\, 6주 뒤까지\nhttps://www.foresttri
+ p.go.kr/indvz/main.do?hmpgId=ID02030015\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:suncheon-open-every@camping.gadeul
 DTSTAMP:20261225T000000Z
 DTSTART;TZID=Asia/Seoul:20261230T090000
@@ -145,6 +169,18 @@ DESCRIPTION:매월 2일 오전 10시\, 다음 달분\nhttps://www.gmuc.or
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hantangang-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270104T110000
+DTEND;TZID=Asia/Seoul:20270104T113000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+SUMMARY:예약 시작: 한탄강관광지 오토캠핑장
+DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
+ .kr/pub/hantan_payguide.do\n여는 날은 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:oryu-open-every@camping.gadeul
 DTSTAMP:20261225T000000Z
 DTSTART;TZID=Asia/Seoul:20270104T153000
@@ -223,9 +259,10 @@ DTSTART;TZID=Asia/Seoul:20270110T140000
 DTEND;TZID=Asia/Seoul:20270110T143000
 RRULE:FREQ=MONTHLY;BYMONTHDAY=10
 SUMMARY:예약 시작: 우이동가족캠핑장
-DESCRIPTION:매월 10일 오후 2시\, 다음 달분\nhttps://tickets.int
- erpark.com/goods/21000833\n여는 날은 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+DESCRIPTION:매월 10일 오후 2시\, 다음 달분\nhttps://camp.xticke
+ t.kr/web/main?shopEncode=13896b8dd3600159017b0e96c5bd5be7df3236beaa12b8f
+ db7aa462bab916b2f\n여는 날은 바뀔 수 있어요. 공식 안내를 
+ 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
