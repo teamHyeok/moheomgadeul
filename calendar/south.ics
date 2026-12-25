@@ -2,7 +2,7 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
-X-WR-CALNAME:모험가들 지역
+X-WR-CALNAME:모험가들 남부·제주
 BEGIN:VTIMEZONE
 TZID:Asia/Seoul
 BEGIN:STANDARD
@@ -13,8 +13,20 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:jeongeup-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20261225T200000
+DTEND;TZID=Asia/Seoul:20261225T203000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=25
+SUMMARY:예약 시작: 정읍시 국민여가캠핑장
+DESCRIPTION:매월 25일 오후 8시\, 다음 달분\nhttps://www.jeongeu
+ p.go.kr/reserve/index.jeongeup?menuCd=DOM_000001207001003001\n여는 날
+ 은 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:gosan-open-every@camping.gadeul
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Asia/Seoul:20261228T090000
 DTEND;TZID=Asia/Seoul:20261228T093000
 RRULE:FREQ=WEEKLY;BYDAY=MO
@@ -25,8 +37,20 @@ DESCRIPTION:월요일 오전 9시\, 3주 뒤 한 주분\nhttps://www.fore
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:banghwadong-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20261228T090000
+DTEND;TZID=Asia/Seoul:20261228T093000
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:예약 시작: 방화동자연휴양림
+DESCRIPTION:월요일 오전 9시\, 4주 뒤까지\nhttps://www.foresttri
+ p.go.kr/indvz/main.do?hmpgId=ID02030082\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:hwawangsan-open-every@camping.gadeul
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Asia/Seoul:20261230T090000
 DTEND;TZID=Asia/Seoul:20261230T093000
 RRULE:FREQ=WEEKLY;BYDAY=WE
@@ -37,44 +61,80 @@ DESCRIPTION:수요일 오전 9시\, 6주 뒤까지\nhttps://www.foresttri
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:donggang-open-every@camping.gadeul
-DTSTAMP:20261224T000000Z
-DTSTART;TZID=Asia/Seoul:20270101T110000
-DTEND;TZID=Asia/Seoul:20270101T113000
-RRULE:FREQ=MONTHLY;BYMONTHDAY=1
-SUMMARY:예약 시작: 동강전망자연휴양림
-DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://jsimc.huyan
- g.co.kr:453/reservation.asp?location=001&wloc=C01\n여는 날은 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+UID:songjeong-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20261230T090000
+DTEND;TZID=Asia/Seoul:20261230T093000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:예약 시작: 송정자연휴양림
+DESCRIPTION:수요일 오전 9시\, 6주 뒤까지\nhttps://www.foresttri
+ p.go.kr/indvz/main.do?hmpgId=ID02030076\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:daeunsan-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20261230T090000
+DTEND;TZID=Asia/Seoul:20261230T093000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:예약 시작: 대운산자연휴양림
+DESCRIPTION:수요일 오전 9시\, 6주 뒤까지\nhttps://www.foresttri
+ p.go.kr/indvz/main.do?hmpgId=ID02030038\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jeamsan-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20261230T100000
+DTEND;TZID=Asia/Seoul:20261230T103000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:예약 시작: 제암산자연휴양림
+DESCRIPTION:수요일 오전 10시\, 3주 뒤까지\nhttps://www.foresttr
+ ip.go.kr/indvz/main.do?hmpgId=ID02030090\n여는 날은 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:suncheon-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20261230T090000
+DTEND;TZID=Asia/Seoul:20261230T093000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:예약 시작: 순천자연휴양림
+DESCRIPTION:수요일 오전 9시\, 6주 뒤까지\nhttps://www.foresttri
+ p.go.kr/indvz/main.do?hmpgId=ID02030058\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:daejeo-open-every@camping.gadeul
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Asia/Seoul:20270101T130000
 DTEND;TZID=Asia/Seoul:20270101T133000
 RRULE:FREQ=MONTHLY;BYMONTHDAY=1
 SUMMARY:예약 시작: 대저캠핑장
-DESCRIPTION:매월 1일 13시~3일 13시 추첨\nhttps://www.daejeocampin
- g.com/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인하
+DESCRIPTION:매월 1~3일 추첨\, 다음 달분\nhttps://www.daejeocampi
+ ng.com/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인하
  세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hwamyung-open-every@camping.gadeul
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Asia/Seoul:20270101T090000
 DTEND;TZID=Asia/Seoul:20270101T093000
 RRULE:FREQ=MONTHLY;BYMONTHDAY=1
 SUMMARY:예약 시작: 화명오토캠핑장
-DESCRIPTION:매월 1일 9시~3일 9시 추첨\nhttps://www.hwamyungcampin
- g.com/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인하
- 세요.
+DESCRIPTION:매월 1~3일 추첨\, 다음 달분\nhttps://www.hwamyungcam
+ ping.com/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gyorae-open-every@camping.gadeul
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Asia/Seoul:20270101T090000
 DTEND;TZID=Asia/Seoul:20270101T093000
 RRULE:FREQ=MONTHLY;BYMONTHDAY=1
@@ -86,7 +146,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgeun-open-every@camping.gadeul
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Asia/Seoul:20270101T090000
 DTEND;TZID=Asia/Seoul:20270101T093000
 RRULE:FREQ=MONTHLY;BYMONTHDAY=1
@@ -97,32 +157,308 @@ DESCRIPTION:매월 1일 오전 9시\, 다음 달분\nhttps://www.foresttr
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:samnak-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270101T110000
+DTEND;TZID=Asia/Seoul:20270101T113000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+SUMMARY:예약 시작: 삼락생태공원 오토캠핑장
+DESCRIPTION:매월 1~3일 추첨\, 다음 달분\nhttps://www.nakdongcamp
+ ing.com/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인하
+ 세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:geumhogang-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270101T090000
+DTEND;TZID=Asia/Seoul:20270101T093000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+SUMMARY:예약 시작: 금호강오토캠핑장
+DESCRIPTION:매월 1일 오전 9시\, 다음 달분\nhttps://www.buk.daeg
+ u.kr/reserve/index.do?menu_id=00002981\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sannaedeul-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270101T090000
+DTEND;TZID=Asia/Seoul:20270101T093000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+SUMMARY:예약 시작: 산내들오토캠핑장
+DESCRIPTION:매월 1일 오전 9시\, 다음 달분\nhttps://www.gc.go.kr
+ /sannaedeul/main.do\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jeungsan-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270101T090000
+DTEND;TZID=Asia/Seoul:20270101T093000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+SUMMARY:예약 시작: 증산수도계곡캠핑장
+DESCRIPTION:매월 1일 오전 9시\, 다음 달분\nhttps://www.gc.go.kr
+ /sudo/main.do\n여는 날은 바뀔 수 있어요. 공식 안내를 확
+ 인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miryang-arirang-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270101T103000
+DTEND;TZID=Asia/Seoul:20270101T110000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+SUMMARY:예약 시작: 밀양아리랑 오토캠핑장
+DESCRIPTION:매월 1일 오전 10시 30분\, 다음 달분\nhttp://www.ar
+ irangcamp.co.kr/00_main/main.asp\n여는 날은 바뀔 수 있어요. 
+ 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:danghangpo-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270101T100000
+DTEND;TZID=Asia/Seoul:20270101T103000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+SUMMARY:예약 시작: 당항포 오토캠핑장
+DESCRIPTION:매월 1일 오전 10시\, 다음 달분\nhttps://www.gngsctf
+ .or.kr/danghangpo/index.goseong\n여는 날은 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dalcheon-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270101T100000
+DTEND;TZID=Asia/Seoul:20270101T103000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+SUMMARY:예약 시작: 달천공원 오토캠핑장
+DESCRIPTION:매월 1일 오전 10시\, 다음 달분\nhttps://camp.changw
+ on.go.kr/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:odosan-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270101T090000
+DTEND;TZID=Asia/Seoul:20270101T093000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+SUMMARY:예약 시작: 오도산자연휴양림
+DESCRIPTION:매월 1일 오전 9시\, 다음 달분\nhttps://www.foresttr
+ ip.go.kr/indvz/main.do?hmpgId=ID02030068\n여는 날은 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hyangnosan-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270101T090000
+DTEND;TZID=Asia/Seoul:20270101T093000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+SUMMARY:예약 시작: 무주향로산자연휴양림
+DESCRIPTION:매월 1일 오전 9시\, 다음 달분\nhttps://www.foresttr
+ ip.go.kr/indvz/main.do?hmpgId=ID02030108\n여는 날은 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gwaneumsa-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270101T090000
+DTEND;TZID=Asia/Seoul:20270101T093000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+SUMMARY:예약 시작: 관음사지구 야영장
+DESCRIPTION:매월 1일 오전 9시\, 다음 달분\nhttps://www.jeju.go.
+ kr/is/hallasancamp/\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dalseo-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270102T140000
+DTEND;TZID=Asia/Seoul:20270102T143000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=2
+SUMMARY:예약 시작: 달서별빛캠프
+DESCRIPTION:매월 2일 오후 2시\, 다음 달분\nhttps://dalseocamp.k
+ r/html/main.php\n여는 날은 바뀔 수 있어요. 공식 안내를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gumi-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270102T100000
+DTEND;TZID=Asia/Seoul:20270102T103000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=2
+SUMMARY:예약 시작: 구미시낙동강캠핑장
+DESCRIPTION:매월 2일 오전 10시\, 다음 달분\nhttps://www.gmuc.or
+ .kr/camping/index.do\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oryu-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270104T153000
+DTEND;TZID=Asia/Seoul:20270104T160000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+SUMMARY:예약 시작: 경주 오류캠핑장
+DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
+ r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marino-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270105T140000
+DTEND;TZID=Asia/Seoul:20270105T143000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=5
+SUMMARY:예약 시작: 영도 마리노 오토캠핑장
+DESCRIPTION:매월 5~9일 추첨\, 다음 달분\nhttps://www.yeongdo.go.
+ kr/marinocamping/main.web\n여는 날은 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:iphwasan-open-every@camping.gadeul
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Asia/Seoul:20270106T100000
 DTEND;TZID=Asia/Seoul:20270106T103000
 RRULE:FREQ=MONTHLY;BYMONTHDAY=6
 SUMMARY:예약 시작: 입화산 제2오토야영장
-DESCRIPTION:매월 6일 오전 10시~8일 추첨\nhttps://camping.junggu.
+DESCRIPTION:매월 6~8일 추첨\, 다음 달분\nhttps://camping.junggu.
  ulsan.kr/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
  하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:suraeuisan-open-every@camping.gadeul
-DTSTAMP:20261224T000000Z
-DTSTART;TZID=Asia/Seoul:20270301T100000
-DTEND;TZID=Asia/Seoul:20270301T103000
-RRULE:FREQ=MONTHLY;BYMONTH=3,4,5,6,7,8,9,10;BYMONTHDAY=1
-SUMMARY:예약 시작: 수레의산자연휴양림
-DESCRIPTION:매월 1일 오전 10시\, 다음 달분\nhttps://www.forestt
- rip.go.kr/indvz/main.do?hmpgId=ID02030017\n여는 날은 바뀔 수 있
+UID:jakcheonjeong-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270106T090000
+DTEND;TZID=Asia/Seoul:20270106T093000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=6
+SUMMARY:예약 시작: 작천정별빛야영장
+DESCRIPTION:매월 6~8일 추첨\, 다음 달분\nhttps://camping.ulju.ul
+ san.kr/ujcamping/index_main\n여는 날은 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deungeok-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270106T090000
+DTEND;TZID=Asia/Seoul:20270106T093000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=6
+SUMMARY:예약 시작: 등억알프스야영장
+DESCRIPTION:매월 6~8일 추첨\, 다음 달분\nhttps://camping.ulju.ul
+ san.kr/ujcamping/index_main\n여는 날은 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:taehwayeon-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270106T100000
+DTEND;TZID=Asia/Seoul:20270106T103000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=6
+SUMMARY:예약 시작: 태화연 야영장
+DESCRIPTION:매월 6~8일 추첨\, 다음 달분\nhttps://camping.junggu.
+ ulsan.kr/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hwangbangsan-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270106T100000
+DTEND;TZID=Asia/Seoul:20270106T103000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=6
+SUMMARY:예약 시작: 황방산 생태야영장
+DESCRIPTION:매월 6~8일 추첨\, 다음 달분\nhttps://camping.junggu.
+ ulsan.kr/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hwangsan-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270106T100000
+DTEND;TZID=Asia/Seoul:20270106T103000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=6
+SUMMARY:예약 시작: 황산캠핑장
+DESCRIPTION:매월 6~9일 추첨\, 다음 달분\nhttps://www.yssisul.or.
+ kr/stms/hs\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:doraejae-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270201T090000
+DTEND;TZID=Asia/Seoul:20270201T093000
+RRULE:FREQ=MONTHLY;BYMONTH=2,3,4,5,6,7,8,9,10;BYMONTHDAY=1
+SUMMARY:예약 시작: 도래재자연휴양림
+DESCRIPTION:매월 1일 오전 9시\, 다음 달분\nhttps://www.foresttr
+ ip.go.kr/indvz/main.do?hmpgId=ID02030115\n여는 날은 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bonghwangsan-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270203T090000
+DTEND;TZID=Asia/Seoul:20270203T093000
+RRULE:FREQ=WEEKLY;BYMONTH=2,3,4,5,6,7,8,9,10;BYDAY=WE
+SUMMARY:예약 시작: 봉황산자연휴양림
+DESCRIPTION:수요일 오전 9시\, 6주 뒤까지\nhttps://www.foresttri
+ p.go.kr/indvz/main.do?hmpgId=ID02030097\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seogwipo-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270203T090000
+DTEND;TZID=Asia/Seoul:20270203T093000
+RRULE:FREQ=WEEKLY;BYMONTH=2,3,4,5,6,7,8,9,10;BYDAY=WE
+SUMMARY:예약 시작: 서귀포자연휴양림
+DESCRIPTION:수요일 오전 9시\, 6주 뒤까지\nhttps://www.foresttri
+ p.go.kr/indvz/main.do?hmpgId=ID02030013\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hwangmaesan-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270208T090000
+DTEND;TZID=Asia/Seoul:20270208T093000
+RRULE:FREQ=MONTHLY;BYMONTH=2,3,4,5,6,7,8,9,10;BYMONTHDAY=8
+SUMMARY:예약 시작: 황매산 숲속야영장
+DESCRIPTION:매월 8~12일 추첨\, 다음 달분\nhttps://www.hc.go.kr/0
+ 9464/09499/09500.web\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:palyeongsan-open-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270401T090000
+DTEND;TZID=Asia/Seoul:20270401T093000
+RRULE:FREQ=MONTHLY;BYMONTH=4,5,6,7,8,9,10;BYMONTHDAY=1
+SUMMARY:예약 시작: 팔영산자연휴양림
+DESCRIPTION:매월 1일 오전 9시\, 다음 달분\nhttps://www.foresttr
+ ip.go.kr/indvz/main.do?hmpgId=ID02030069\n여는 날은 바뀔 수 있
  어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tohamsan-open-every@camping.gadeul
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Asia/Seoul:20270501T090000
 DTEND;TZID=Asia/Seoul:20270501T093000
 RRULE:FREQ=MONTHLY;BYMONTH=5,6,7,8,9;BYMONTHDAY=1

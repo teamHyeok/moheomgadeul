@@ -14,12 +14,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:iphwasan-open-every@camping.gadeul
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Asia/Seoul:20270106T100000
 DTEND;TZID=Asia/Seoul:20270106T103000
 RRULE:FREQ=MONTHLY;BYMONTHDAY=6
 SUMMARY:예약 시작: 입화산 제2오토야영장
-DESCRIPTION:매월 6일 오전 10시~8일 추첨\nhttps://camping.junggu.
+DESCRIPTION:매월 6~8일 추첨\, 다음 달분\nhttps://camping.junggu.
  ulsan.kr/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
  하세요.
 TRANSP:TRANSPARENT

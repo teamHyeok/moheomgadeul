@@ -14,13 +14,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:daejeo-open-every@camping.gadeul
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Asia/Seoul:20270101T130000
 DTEND;TZID=Asia/Seoul:20270101T133000
 RRULE:FREQ=MONTHLY;BYMONTHDAY=1
 SUMMARY:예약 시작: 대저캠핑장
-DESCRIPTION:매월 1일 13시~3일 13시 추첨\nhttps://www.daejeocampin
- g.com/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인하
+DESCRIPTION:매월 1~3일 추첨\, 다음 달분\nhttps://www.daejeocampi
+ ng.com/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인하
  세요.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
