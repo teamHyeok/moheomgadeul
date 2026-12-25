@@ -12,6 +12,11 @@ SUMMARY:고카프 인천
 DESCRIPTION:https://www.caf.co.kr/exhibition-info/2027-incheon-gocaf-2/\n
  날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:고카프 인천
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gocaf-incheon-day-20271029@camping.gadeul
@@ -22,5 +27,10 @@ SUMMARY:고카프 인천
 DESCRIPTION:https://www.caf.co.kr/exhibition-info/2027-incheon-gocaf-2/\n
  날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:고카프 인천
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -12,6 +12,11 @@ SUMMARY:고카프 수원
 DESCRIPTION:https://www.caf.co.kr/exhibition-info/\n날짜는 바뀔 수 
  있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:고카프 수원
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gocaf-suwon-day-20270618@camping.gadeul
@@ -22,6 +27,11 @@ SUMMARY:고카프 수원
 DESCRIPTION:https://www.caf.co.kr/exhibition-info/\n날짜는 바뀔 수 
  있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:고카프 수원
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gocaf-suwon-day-20270827@camping.gadeul
@@ -32,5 +42,10 @@ SUMMARY:고카프 수원
 DESCRIPTION:https://www.caf.co.kr/exhibition-info/\n날짜는 바뀔 수 
  있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:고카프 수원
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 END:VCALENDAR
