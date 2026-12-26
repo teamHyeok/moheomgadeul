@@ -21,7 +21,7 @@ RRULE:FREQ=MONTHLY;BYMONTH=4,5,6,8,9;BYMONTHDAY=1
 SUMMARY:예약 시작: 다리안캠핑장
 DESCRIPTION:매월 1일 오전 9시\, 7~8월분은 6월 1일\nhttps://cam
  p.dytc.or.kr/\n여는 날은 바뀔 수 있어요. 공식 안내를 확
- 인하세요.
+ 인하세요.\n정리한 쪽: https://moheomgadeul.com/c/darian/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

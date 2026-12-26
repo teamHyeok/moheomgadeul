@@ -21,7 +21,8 @@ RRULE:FREQ=MONTHLY;BYMONTHDAY=1
 SUMMARY:예약 시작: 산내들오토캠핑장
 DESCRIPTION:매월 1일 오전 9시\, 다음 달분\nhttps://www.gc.go.kr
  /sannaedeul/main.do\n여는 날은 바뀔 수 있어요. 공식 안내
- 를 확인하세요.
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/sannaede
+ ul/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

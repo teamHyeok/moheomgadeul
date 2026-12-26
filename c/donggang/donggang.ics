@@ -21,7 +21,8 @@ RRULE:FREQ=MONTHLY;BYMONTH=3,4,5,6,7,8,9,10;BYMONTHDAY=1
 SUMMARY:예약 시작: 동강전망자연휴양림
 DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://jsimc.huyan
  g.co.kr:453/reservation.asp?location=001&wloc=C01\n여는 날은 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /moheomgadeul.com/c/donggang/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

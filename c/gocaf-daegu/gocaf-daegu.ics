@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270308
 SUMMARY:고카프 대구
 DESCRIPTION:https://www.caf.co.kr/exhibition-info/2027-daegu-gocaf/\n날
- 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://moheomgadeul.com/c/gocaf-daegu/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:고카프 대구
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:고카프 대구

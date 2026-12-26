@@ -21,7 +21,8 @@ RRULE:FREQ=MONTHLY;BYMONTHDAY=1
 SUMMARY:예약 시작: 회동 솔향캠핑장
 DESCRIPTION:매월 1일 오전 10시\, 다음 달분\nhttps://jsimc.or.kr
  /layout/basic/page/page1/page12-info.html\n여는 날은 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheom
+ gadeul.com/c/hoedong/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

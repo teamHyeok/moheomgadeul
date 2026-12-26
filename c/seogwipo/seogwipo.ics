@@ -21,7 +21,8 @@ RRULE:FREQ=WEEKLY;BYMONTH=2,3,4,5,6,7,8,9,10;BYDAY=WE
 SUMMARY:예약 시작: 서귀포자연휴양림
 DESCRIPTION:수요일 오전 9시\, 6주 뒤까지\nhttps://www.foresttri
  p.go.kr/indvz/main.do?hmpgId=ID02030013\n여는 날은 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/seogwipo/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

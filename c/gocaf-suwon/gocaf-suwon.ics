@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270329
 SUMMARY:고카프 수원
 DESCRIPTION:https://www.caf.co.kr/exhibition-info/\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://moh
+ eomgadeul.com/c/gocaf-suwon/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:고카프 수원
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:고카프 수원
@@ -25,8 +31,14 @@ DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270621
 SUMMARY:고카프 수원
 DESCRIPTION:https://www.caf.co.kr/exhibition-info/\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://moh
+ eomgadeul.com/c/gocaf-suwon/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:고카프 수원
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:고카프 수원
@@ -40,8 +52,14 @@ DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270830
 SUMMARY:고카프 수원
 DESCRIPTION:https://www.caf.co.kr/exhibition-info/\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://moh
+ eomgadeul.com/c/gocaf-suwon/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:고카프 수원
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:고카프 수원

@@ -21,7 +21,8 @@ RRULE:FREQ=MONTHLY;BYMONTHDAY=10
 SUMMARY:예약 시작: 산장관광지 캠핑장
 DESCRIPTION:매월 10일 오후 4시\, 다음 달분\nhttps://www.gpfmc.o
  r.kr/page/selectPage.do?muNo=697\n여는 날은 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.c
+ om/c/sanjang/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

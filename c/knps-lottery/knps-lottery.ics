@@ -21,7 +21,8 @@ RRULE:FREQ=MONTHLY;BYMONTH=2,4,6,8,10,12;BYMONTHDAY=1
 SUMMARY:예약 시작: 국립공원 야영장 추첨
 DESCRIPTION:짝수 달 1일에 시작\nhttps://reservation.knps.or.kr/res
  ervation/selectCampLottery.do\n여는 날은 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/
+ c/knps-lottery/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

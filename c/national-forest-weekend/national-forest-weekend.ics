@@ -14,14 +14,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:national-forest-weekend-open-every@camping.gadeul
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Asia/Seoul:20270104T090000
 DTEND;TZID=Asia/Seoul:20270104T093000
 RRULE:FREQ=MONTHLY;BYMONTHDAY=4
 SUMMARY:예약 시작: 국립자연휴양림 주말 추첨
 DESCRIPTION:매월 4~9일\, 다음 달분 추첨\nhttps://www.foresttrip.
  go.kr/rep/drlts/drltsUseGdnc.do?hmpgId=FRIP&menuId=001003004\n여는 날
- 은 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 은 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://moheomgadeul.com/c/national-forest-weekend/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -31,6 +32,70 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:예약 시작: 국립자연휴양림 주말 추첨
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:national-forest-weekend-close-every@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Asia/Seoul:20270109T090000
+DTEND;TZID=Asia/Seoul:20270109T093000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=9
+SUMMARY:예약 마감: 국립자연휴양림 주말 추첨
+DESCRIPTION:매월 4~9일\, 다음 달분 추첨\nhttps://www.foresttrip.
+ go.kr/rep/drlts/drltsUseGdnc.do?hmpgId=FRIP&menuId=001003004\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://moheomgadeul.com/c/national-forest-weekend/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 마감: 국립자연휴양림 주말 추첨
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:national-forest-weekend-then10-every@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Asia/Seoul:20270110T160000
+DTEND;TZID=Asia/Seoul:20270110T163000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=10
+SUMMARY:추첨 발표: 국립자연휴양림 주말 추첨
+DESCRIPTION:매월 4~9일\, 다음 달분 추첨\nhttps://www.foresttrip.
+ go.kr/rep/drlts/drltsUseGdnc.do?hmpgId=FRIP&menuId=001003004\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://moheomgadeul.com/c/national-forest-weekend/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:추첨 발표: 국립자연휴양림 주말 추첨
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:추첨 발표: 국립자연휴양림 주말 추첨
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:national-forest-weekend-then15-every@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Asia/Seoul:20270115T090000
+DTEND;TZID=Asia/Seoul:20270115T093000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=15
+SUMMARY:남은 자리 예약: 국립자연휴양림 주말 추첨
+DESCRIPTION:매월 4~9일\, 다음 달분 추첨\nhttps://www.foresttrip.
+ go.kr/rep/drlts/drltsUseGdnc.do?hmpgId=FRIP&menuId=001003004\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://moheomgadeul.com/c/national-forest-weekend/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:남은 자리 예약: 국립자연휴양림 주말 추첨
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:남은 자리 예약: 국립자연휴양림 주말 추첨
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

@@ -21,7 +21,8 @@ RRULE:FREQ=MONTHLY;BYMONTH=2,3,4,5,6,7,8,9,10;BYMONTHDAY=8
 SUMMARY:예약 시작: 황매산 숲속야영장
 DESCRIPTION:매월 8~12일 추첨\, 다음 달분\nhttps://www.hc.go.kr/0
  9464/09499/09500.web\n여는 날은 바뀔 수 있어요. 공식 안내
- 를 확인하세요.
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/hwangmae
+ san/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -32,6 +33,23 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:예약 시작: 황매산 숲속야영장
 TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hwangmaesan-close-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270212T090000
+DTEND;TZID=Asia/Seoul:20270212T093000
+RRULE:FREQ=MONTHLY;BYMONTH=2,3,4,5,6,7,8,9,10;BYMONTHDAY=12
+SUMMARY:예약 마감: 황매산 숲속야영장
+DESCRIPTION:매월 8~12일 추첨\, 다음 달분\nhttps://www.hc.go.kr/0
+ 9464/09499/09500.web\n날짜는 바뀔 수 있어요. 공식 안내를 
+ 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/hwangmaesan/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 마감: 황매산 숲속야영장
+TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 END:VCALENDAR

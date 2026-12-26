@@ -21,7 +21,8 @@ RRULE:FREQ=WEEKLY;BYDAY=WE
 SUMMARY:예약 시작: 제암산자연휴양림
 DESCRIPTION:수요일 오전 10시\, 3주 뒤까지\nhttps://www.foresttr
  ip.go.kr/indvz/main.do?hmpgId=ID02030090\n여는 날은 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheom
+ gadeul.com/c/jeamsan/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

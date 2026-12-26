@@ -21,7 +21,8 @@ RRULE:FREQ=MONTHLY;BYMONTHDAY=1
 SUMMARY:예약 시작: 붉은오름자연휴양림
 DESCRIPTION:매월 1일 오전 9시\, 다음 달분\nhttps://www.foresttr
  ip.go.kr/indvz/main.do?hmpgId=ID02030014\n여는 날은 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheom
+ gadeul.com/c/bulgeun/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -21,7 +21,7 @@ RRULE:FREQ=MONTHLY;BYMONTHDAY=6
 SUMMARY:예약 시작: 황방산 생태야영장
 DESCRIPTION:매월 6~8일 추첨\, 다음 달분\nhttps://camping.junggu.
  ulsan.kr/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
- 하세요.
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/hwangbangsan/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -32,6 +32,23 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:예약 시작: 황방산 생태야영장
 TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hwangbangsan-close-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270108T090000
+DTEND;TZID=Asia/Seoul:20270108T093000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=8
+SUMMARY:예약 마감: 황방산 생태야영장
+DESCRIPTION:매월 6~8일 추첨\, 다음 달분\nhttps://camping.junggu.
+ ulsan.kr/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
+ 요.\n정리한 쪽: https://moheomgadeul.com/c/hwangbangsan/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 마감: 황방산 생태야영장
+TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 END:VCALENDAR

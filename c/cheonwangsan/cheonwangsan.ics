@@ -21,7 +21,8 @@ RRULE:FREQ=MONTHLY;BYMONTHDAY=12
 SUMMARY:예약 시작: 천왕산가족캠핑장
 DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
  go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/cheonwangsan/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

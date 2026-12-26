@@ -1,0 +1,124 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:모험가들 부산 캠핑장 예약
+BEGIN:VTIMEZONE
+TZID:Asia/Seoul
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:KST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:daejeo-open-every@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Asia/Seoul:20270101T130000
+DTEND;TZID=Asia/Seoul:20270101T133000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+SUMMARY:예약 시작: 대저캠핑장
+DESCRIPTION:매월 1~3일 추첨\, 다음 달분\nhttps://www.daejeocampi
+ ng.com/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인하
+ 세요.\n정리한 쪽: https://moheomgadeul.com/c/daejeo/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hwamyung-open-every@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Asia/Seoul:20270101T090000
+DTEND;TZID=Asia/Seoul:20270101T093000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+SUMMARY:예약 시작: 화명오토캠핑장
+DESCRIPTION:매월 1~3일 추첨\, 다음 달분\nhttps://www.hwamyungcam
+ ping.com/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/hwamyung/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:samnak-open-every@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Asia/Seoul:20270101T110000
+DTEND;TZID=Asia/Seoul:20270101T113000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+SUMMARY:예약 시작: 삼락생태공원 오토캠핑장
+DESCRIPTION:매월 1~3일 추첨\, 다음 달분\nhttps://www.nakdongcamp
+ ing.com/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인하
+ 세요.\n정리한 쪽: https://moheomgadeul.com/c/samnak/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:daejeo-close-every@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Asia/Seoul:20270103T090000
+DTEND;TZID=Asia/Seoul:20270103T093000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=3
+SUMMARY:예약 마감: 대저캠핑장
+DESCRIPTION:매월 1~3일 추첨\, 다음 달분\nhttps://www.daejeocampi
+ ng.com/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
+ 요.\n정리한 쪽: https://moheomgadeul.com/c/daejeo/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hwamyung-close-every@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Asia/Seoul:20270103T090000
+DTEND;TZID=Asia/Seoul:20270103T093000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=3
+SUMMARY:예약 마감: 화명오토캠핑장
+DESCRIPTION:매월 1~3일 추첨\, 다음 달분\nhttps://www.hwamyungcam
+ ping.com/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
+ 요.\n정리한 쪽: https://moheomgadeul.com/c/hwamyung/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:samnak-close-every@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Asia/Seoul:20270103T090000
+DTEND;TZID=Asia/Seoul:20270103T093000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=3
+SUMMARY:예약 마감: 삼락생태공원 오토캠핑장
+DESCRIPTION:매월 1~3일 추첨\, 다음 달분\nhttps://www.nakdongcamp
+ ing.com/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
+ 요.\n정리한 쪽: https://moheomgadeul.com/c/samnak/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:samnak-then5-every@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Asia/Seoul:20270105T110000
+DTEND;TZID=Asia/Seoul:20270105T113000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=5
+SUMMARY:남은 자리 예약: 삼락생태공원 오토캠핑장
+DESCRIPTION:매월 1~3일 추첨\, 다음 달분\nhttps://www.nakdongcamp
+ ing.com/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
+ 요.\n정리한 쪽: https://moheomgadeul.com/c/samnak/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marino-open-every@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Asia/Seoul:20270105T140000
+DTEND;TZID=Asia/Seoul:20270105T143000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=5
+SUMMARY:예약 시작: 영도 마리노 오토캠핑장
+DESCRIPTION:매월 5~9일 추첨\, 다음 달분\nhttps://www.yeongdo.go.
+ kr/marinocamping/main.web\n여는 날은 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ma
+ rino/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marino-close-every@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Asia/Seoul:20270109T090000
+DTEND;TZID=Asia/Seoul:20270109T093000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=9
+SUMMARY:예약 마감: 영도 마리노 오토캠핑장
+DESCRIPTION:매월 5~9일 추첨\, 다음 달분\nhttps://www.yeongdo.go.
+ kr/marinocamping/main.web\n날짜는 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/marino/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

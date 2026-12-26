@@ -21,7 +21,8 @@ RRULE:FREQ=WEEKLY;BYDAY=MO
 SUMMARY:예약 시작: 방화동자연휴양림
 DESCRIPTION:월요일 오전 9시\, 4주 뒤까지\nhttps://www.foresttri
  p.go.kr/indvz/main.do?hmpgId=ID02030082\n여는 날은 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/banghwadong/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

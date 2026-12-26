@@ -21,7 +21,7 @@ RRULE:FREQ=MONTHLY;BYMONTHDAY=2
 SUMMARY:예약 시작: 달서별빛캠프
 DESCRIPTION:매월 2일 오후 2시\, 다음 달분\nhttps://dalseocamp.k
  r/html/main.php\n여는 날은 바뀔 수 있어요. 공식 안내를 
- 확인하세요.
+ 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/dalseo/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

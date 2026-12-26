@@ -21,7 +21,7 @@ RRULE:FREQ=MONTHLY;BYMONTHDAY=2
 SUMMARY:예약 시작: 구미시낙동강캠핑장
 DESCRIPTION:매월 2일 오전 10시\, 다음 달분\nhttps://www.gmuc.or
  .kr/camping/index.do\n여는 날은 바뀔 수 있어요. 공식 안내
- 를 확인하세요.
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/gumi/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

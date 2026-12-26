@@ -21,7 +21,8 @@ RRULE:FREQ=MONTHLY;BYMONTHDAY=5
 SUMMARY:예약 시작: 용인자연휴양림
 DESCRIPTION:매월 5~9일 추첨\, 다음 달분\nhttps://www.foresttrip.
  go.kr/indvz/main.do?hmpgId=ID02030031\n여는 날은 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/yongin/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -31,6 +32,47 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:예약 시작: 용인자연휴양림
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yongin-close-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270109T090000
+DTEND;TZID=Asia/Seoul:20270109T093000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=9
+SUMMARY:예약 마감: 용인자연휴양림
+DESCRIPTION:매월 5~9일 추첨\, 다음 달분\nhttps://www.foresttrip.
+ go.kr/indvz/main.do?hmpgId=ID02030031\n날짜는 바뀔 수 있어요. 
+ 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.c
+ om/c/yongin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 마감: 용인자연휴양림
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yongin-then10-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270110T130000
+DTEND;TZID=Asia/Seoul:20270110T133000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=10
+SUMMARY:남은 자리 예약: 용인자연휴양림
+DESCRIPTION:매월 5~9일 추첨\, 다음 달분\nhttps://www.foresttrip.
+ go.kr/indvz/main.do?hmpgId=ID02030031\n날짜는 바뀔 수 있어요. 
+ 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.c
+ om/c/yongin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:남은 자리 예약: 용인자연휴양림
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:남은 자리 예약: 용인자연휴양림
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

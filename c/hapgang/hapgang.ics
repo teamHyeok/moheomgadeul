@@ -21,7 +21,8 @@ RRULE:FREQ=MONTHLY;BYMONTHDAY=6
 SUMMARY:예약 시작: 합강캠핑장
 DESCRIPTION:매월 6일 오후 2시\, 다음 달분\nhttps://sjfmc.moonhw
  ain.net:451/rsvc/rsv_srm.html?b_id=hapgang\n여는 날은 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheom
+ gadeul.com/c/hapgang/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

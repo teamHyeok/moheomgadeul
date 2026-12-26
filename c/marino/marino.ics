@@ -21,7 +21,8 @@ RRULE:FREQ=MONTHLY;BYMONTHDAY=5
 SUMMARY:예약 시작: 영도 마리노 오토캠핑장
 DESCRIPTION:매월 5~9일 추첨\, 다음 달분\nhttps://www.yeongdo.go.
  kr/marinocamping/main.web\n여는 날은 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ma
+ rino/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -32,6 +33,23 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:예약 시작: 영도 마리노 오토캠핑장
 TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:marino-close-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270109T090000
+DTEND;TZID=Asia/Seoul:20270109T093000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=9
+SUMMARY:예약 마감: 영도 마리노 오토캠핑장
+DESCRIPTION:매월 5~9일 추첨\, 다음 달분\nhttps://www.yeongdo.go.
+ kr/marinocamping/main.web\n날짜는 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/marino/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 마감: 영도 마리노 오토캠핑장
+TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 END:VCALENDAR

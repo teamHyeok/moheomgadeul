@@ -14,7 +14,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:national-forest-weekday-open-every@camping.gadeul
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Asia/Seoul:20261230T090000
 DTEND;TZID=Asia/Seoul:20261230T093000
 RRULE:FREQ=WEEKLY;BYDAY=WE
@@ -22,7 +22,8 @@ SUMMARY:예약 시작: 국립자연휴양림 주중 선착순
 DESCRIPTION:수요일 오전 9시\, 6주 뒤까지\nhttps://www.foresttri
  p.go.kr/pot/cc/nm/selectNticBbrssDtlView.do?twbbsId=281302&bbrssMsterId=
  BBRSSMSTER_00000001&hmpgId=FRIP&menuId=004001\n여는 날은 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://moh
+ eomgadeul.com/c/national-forest-weekday/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

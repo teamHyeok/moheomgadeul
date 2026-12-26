@@ -21,7 +21,8 @@ RRULE:FREQ=MONTHLY;BYMONTHDAY=15
 SUMMARY:예약 시작: 공릉관광지 캠핑장
 DESCRIPTION:매월 15일 오전 11시\, 다음 달분\nhttps://nol.yanolj
  a.com/stay/domestic/10070096\n여는 날은 바뀔 수 있어요. 공식
-  안내를 확인하세요.
+  안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/g
+ ongneung/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

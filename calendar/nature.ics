@@ -14,7 +14,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:national-forest-weekday-open-every@camping.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Asia/Seoul:20261230T090000
 DTEND;TZID=Asia/Seoul:20261230T093000
 RRULE:FREQ=WEEKLY;BYDAY=WE
@@ -22,43 +22,99 @@ SUMMARY:예약 시작: 국립자연휴양림 주중 선착순
 DESCRIPTION:수요일 오전 9시\, 6주 뒤까지\nhttps://www.foresttri
  p.go.kr/pot/cc/nm/selectNticBbrssDtlView.do?twbbsId=281302&bbrssMsterId=
  BBRSSMSTER_00000001&hmpgId=FRIP&menuId=004001\n여는 날은 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://moh
+ eomgadeul.com/c/national-forest-weekday/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hwacheon-forest-open-every@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Asia/Seoul:20261230T090000
+DTEND;TZID=Asia/Seoul:20261230T093000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:예약 시작: 국립화천숲속야영장
+DESCRIPTION:주말 추첨\, 주중 수요일 9시\nhttps://www.foresttrip
+ .go.kr/indvz/main.do?hmpgId=0116\n여는 날은 바뀔 수 있어요. 
+ 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.c
+ om/c/hwacheon-forest/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:national-forest-weekend-open-every@camping.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Asia/Seoul:20270104T090000
 DTEND;TZID=Asia/Seoul:20270104T093000
 RRULE:FREQ=MONTHLY;BYMONTHDAY=4
 SUMMARY:예약 시작: 국립자연휴양림 주말 추첨
 DESCRIPTION:매월 4~9일\, 다음 달분 추첨\nhttps://www.foresttrip.
  go.kr/rep/drlts/drltsUseGdnc.do?hmpgId=FRIP&menuId=001003004\n여는 날
- 은 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 은 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://moheomgadeul.com/c/national-forest-weekend/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:national-forest-weekend-close-every@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Asia/Seoul:20270109T090000
+DTEND;TZID=Asia/Seoul:20270109T093000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=9
+SUMMARY:예약 마감: 국립자연휴양림 주말 추첨
+DESCRIPTION:매월 4~9일\, 다음 달분 추첨\nhttps://www.foresttrip.
+ go.kr/rep/drlts/drltsUseGdnc.do?hmpgId=FRIP&menuId=001003004\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://moheomgadeul.com/c/national-forest-weekend/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:national-forest-weekend-then10-every@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Asia/Seoul:20270110T160000
+DTEND;TZID=Asia/Seoul:20270110T163000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=10
+SUMMARY:추첨 발표: 국립자연휴양림 주말 추첨
+DESCRIPTION:매월 4~9일\, 다음 달분 추첨\nhttps://www.foresttrip.
+ go.kr/rep/drlts/drltsUseGdnc.do?hmpgId=FRIP&menuId=001003004\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://moheomgadeul.com/c/national-forest-weekend/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:national-forest-weekend-then15-every@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Asia/Seoul:20270115T090000
+DTEND;TZID=Asia/Seoul:20270115T093000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=15
+SUMMARY:남은 자리 예약: 국립자연휴양림 주말 추첨
+DESCRIPTION:매월 4~9일\, 다음 달분 추첨\nhttps://www.foresttrip.
+ go.kr/rep/drlts/drltsUseGdnc.do?hmpgId=FRIP&menuId=001003004\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://moheomgadeul.com/c/national-forest-weekend/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:knps-lottery-open-every@camping.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Asia/Seoul:20270201T090000
 DTEND;TZID=Asia/Seoul:20270201T093000
 RRULE:FREQ=MONTHLY;BYMONTH=2,4,6,8,10,12;BYMONTHDAY=1
 SUMMARY:예약 시작: 국립공원 야영장 추첨
 DESCRIPTION:짝수 달 1일에 시작\nhttps://reservation.knps.or.kr/res
  ervation/selectCampLottery.do\n여는 날은 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/
+ c/knps-lottery/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:knps-shelter-open-every@camping.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Asia/Seoul:20270201T090000
 DTEND;TZID=Asia/Seoul:20270201T093000
 RRULE:FREQ=MONTHLY;BYMONTH=2,4,6,8,10,12;BYMONTHDAY=1
 SUMMARY:예약 시작: 국립공원 대피소
 DESCRIPTION:짝수 달 1일에 추첨 시작\nhttps://reservation.knps.or
  .kr/reservation/shelter/searchSimpleShelterReservation.do\n여는 날은
-  바뀔 수 있어요. 공식 안내를 확인하세요.
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://moheomgadeul.com/c/knps-shelter/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

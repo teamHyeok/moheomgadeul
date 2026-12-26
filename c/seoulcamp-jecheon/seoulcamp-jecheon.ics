@@ -21,7 +21,8 @@ RRULE:FREQ=MONTHLY;BYMONTH=3,4,5,6,7,8,9,10;BYMONTHDAY=20
 SUMMARY:예약 시작: 제천 하늘뜨레 서울캠핑장
 DESCRIPTION:매월 20일 오후 3시\, 다음 달분\nhttps://nol.yanolja
  .com/stay/domestic/10070094\n여는 날은 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/se
+ oulcamp-jecheon/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

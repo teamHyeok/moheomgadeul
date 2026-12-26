@@ -21,7 +21,8 @@ RRULE:FREQ=MONTHLY;BYMONTH=4,5,6,7,8,9,10;BYMONTHDAY=1
 SUMMARY:예약 시작: 팔영산자연휴양림
 DESCRIPTION:매월 1일 오전 9시\, 다음 달분\nhttps://www.foresttr
  ip.go.kr/indvz/main.do?hmpgId=ID02030069\n여는 날은 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheom
+ gadeul.com/c/palyeongsan/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

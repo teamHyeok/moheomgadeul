@@ -21,7 +21,8 @@ RRULE:FREQ=MONTHLY;BYMONTHDAY=6
 SUMMARY:예약 시작: 작천정별빛야영장
 DESCRIPTION:매월 6~8일 추첨\, 다음 달분\nhttps://camping.ulju.ul
  san.kr/ujcamping/index_main\n여는 날은 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ja
+ kcheonjeong/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -31,6 +32,47 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:예약 시작: 작천정별빛야영장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jakcheonjeong-close-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270108T090000
+DTEND;TZID=Asia/Seoul:20270108T093000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=8
+SUMMARY:예약 마감: 작천정별빛야영장
+DESCRIPTION:매월 6~8일 추첨\, 다음 달분\nhttps://camping.ulju.ul
+ san.kr/ujcamping/index_main\n날짜는 바뀔 수 있어요. 공식 안
+ 내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/jakch
+ eonjeong/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 마감: 작천정별빛야영장
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jakcheonjeong-then11-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270111T100000
+DTEND;TZID=Asia/Seoul:20270111T103000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=11
+SUMMARY:남은 자리 예약: 작천정별빛야영장
+DESCRIPTION:매월 6~8일 추첨\, 다음 달분\nhttps://camping.ulju.ul
+ san.kr/ujcamping/index_main\n날짜는 바뀔 수 있어요. 공식 안
+ 내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/jakch
+ eonjeong/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:남은 자리 예약: 작천정별빛야영장
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:남은 자리 예약: 작천정별빛야영장
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

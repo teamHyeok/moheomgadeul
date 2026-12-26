@@ -21,7 +21,8 @@ RRULE:FREQ=MONTHLY;BYMONTHDAY=1
 SUMMARY:예약 시작: 금호강오토캠핑장
 DESCRIPTION:매월 1일 오전 9시\, 다음 달분\nhttps://www.buk.daeg
  u.kr/reserve/index.do?menu_id=00002981\n여는 날은 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/geumhogang/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

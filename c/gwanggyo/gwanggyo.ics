@@ -21,7 +21,8 @@ RRULE:FREQ=MONTHLY;BYMONTHDAY=1
 SUMMARY:예약 시작: 광교호수공원 가족캠핑장
 DESCRIPTION:매월 1~15일 추첨\, 다음 달분\nhttps://www.suwonudc.c
  o.kr/ggcamping/mainPage.do\n여는 날은 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/gw
+ anggyo/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -32,6 +33,24 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:예약 시작: 광교호수공원 가족캠핑장
 TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gwanggyo-close-every@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Seoul:20270115T090000
+DTEND;TZID=Asia/Seoul:20270115T093000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=15
+SUMMARY:예약 마감: 광교호수공원 가족캠핑장
+DESCRIPTION:매월 1~15일 추첨\, 다음 달분\nhttps://www.suwonudc.c
+ o.kr/ggcamping/mainPage.do\n날짜는 바뀔 수 있어요. 공식 안
+ 내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/gwang
+ gyo/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 마감: 광교호수공원 가족캠핑장
+TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 END:VCALENDAR

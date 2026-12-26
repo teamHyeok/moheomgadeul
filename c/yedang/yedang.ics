@@ -21,7 +21,8 @@ RRULE:FREQ=MONTHLY;BYMONTH=2,3,4,5,6,7,8,9,10,11;BYMONTHDAY=1
 SUMMARY:예약 시작: 예당관광지 국민여가캠핑장
 DESCRIPTION:매월 1일 오후 1시\, 다음 달분\nhttps://camping.yesa
  n.go.kr/camping/sub01_01.do\n여는 날은 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ye
+ dang/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

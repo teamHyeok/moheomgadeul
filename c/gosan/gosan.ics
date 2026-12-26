@@ -21,7 +21,8 @@ RRULE:FREQ=WEEKLY;BYDAY=MO
 SUMMARY:예약 시작: 고산 무궁화오토캠핑장
 DESCRIPTION:월요일 오전 9시\, 3주 뒤 한 주분\nhttps://www.fore
  sttrip.go.kr/indvz/main.do?hmpgId=ID02030025\n여는 날은 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://moh
+ eomgadeul.com/c/gosan/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

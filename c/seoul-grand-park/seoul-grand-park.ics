@@ -21,7 +21,8 @@ RRULE:FREQ=MONTHLY;BYMONTH=3,4,5,6,7,8,9,10;BYMONTHDAY=15
 SUMMARY:예약 시작: 서울대공원캠핑장
 DESCRIPTION:매월 15일 오후 2시\, 다음 달분\nhttps://www.seoul.g
  o.kr/storyw/campingjang/park.do\n여는 날은 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/
+ c/seoul-grand-park/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
