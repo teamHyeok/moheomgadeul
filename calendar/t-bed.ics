@@ -2,7 +2,8 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
-X-WR-CALNAME:모험가들 카라반과 글램핑이 있는 캠핑장
+X-WR-CALNAME:모험가들 카라반 · 글램핑 캠핑장 예약일과 
+ 가격
 BEGIN:VTIMEZONE
 TZID:Asia/Seoul
 BEGIN:STANDARD
@@ -54,14 +55,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ansan-hwarang-open-every@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270101T090000
-DTEND;TZID=Asia/Seoul:20270101T093000
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
 RRULE:FREQ=MONTHLY;BYMONTHDAY=1
 SUMMARY:예약 시작: 안산화랑오토캠핑장
 DESCRIPTION:매월 1~7일 추첨\, 15일 남은 자리\nhttps://hwarangca
  mp.ansanuc.net/index.do\n여는 날은 바뀔 수 있어요. 공식 안
  내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ansan
- -hwarang/
+ -hwarang/\n정확한 시각은 공식 안내에서 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -105,13 +106,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:munam-open-every@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270101T090000
-DTEND;TZID=Asia/Seoul:20270101T093000
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
 RRULE:FREQ=MONTHLY;BYMONTHDAY=1
 SUMMARY:예약 시작: 문암생태공원 캠핑장
 DESCRIPTION:매월 1일\, 다음 달분\nhttps://munam.cheongju.go.kr/res
  ervation/reserve.jsp\n여는 날은 바뀔 수 있어요. 공식 안내
- 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/munam/
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/munam/\n
+ 정확한 시각은 공식 안내에서 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -166,9 +168,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chomakgol-close-every@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270103T090000
-DTEND;TZID=Asia/Seoul:20270103T093000
-RRULE:FREQ=MONTHLY;BYMONTHDAY=3
+DTSTART;TZID=Asia/Seoul:20270104T000000
+DTEND;TZID=Asia/Seoul:20270104T003000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=4
 SUMMARY:예약 마감: 초막골생태공원 캠핑장
 DESCRIPTION:매월 1~3일 추첨\, 다음 달분\nhttps://www.gunpouc.or.
  kr/fmcs/682\n날짜는 바뀔 수 있어요. 공식 안내를 확인하
@@ -176,11 +178,10 @@ DESCRIPTION:매월 1~3일 추첨\, 다음 달분\nhttps://www.gunpouc.or.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hantangang-open-every@camping.gadeul
+UID:hantangang-open-shift-20270101@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270104T110000
-DTEND;TZID=Asia/Seoul:20270104T113000
-RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+DTSTART:20270104T020000Z
+DTEND:20270104T023000Z
 SUMMARY:예약 시작: 한탄강관광지 오토캠핑장
 DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
  .kr/pub/hantan_payguide.do\n여는 날은 바뀔 수 있어요. 공식 
@@ -189,11 +190,10 @@ DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:oryu-open-every@camping.gadeul
+UID:oryu-open-shift-20270101@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270104T153000
-DTEND;TZID=Asia/Seoul:20270104T160000
-RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+DTSTART:20270104T063000Z
+DTEND:20270104T070000Z
 SUMMARY:예약 시작: 경주 오류캠핑장
 DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
  r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
@@ -254,14 +254,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ansan-hwarang-close-every@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270107T090000
-DTEND;TZID=Asia/Seoul:20270107T093000
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
 RRULE:FREQ=MONTHLY;BYMONTHDAY=7
 SUMMARY:예약 마감: 안산화랑오토캠핑장
 DESCRIPTION:매월 1~7일 추첨\, 15일 남은 자리\nhttps://hwarangca
  mp.ansanuc.net/index.do\n날짜는 바뀔 수 있어요. 공식 안내
  를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ansan-hw
- arang/
+ arang/\n정확한 시각은 공식 안내에서 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -279,8 +279,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ansan-hwarang-then8-every@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270108T090000
-DTEND;TZID=Asia/Seoul:20270108T093000
+DTSTART;TZID=Asia/Seoul:20270108T100000
+DTEND;TZID=Asia/Seoul:20270108T103000
 RRULE:FREQ=MONTHLY;BYMONTHDAY=8
 SUMMARY:추첨 발표: 안산화랑오토캠핑장
 DESCRIPTION:매월 1~7일 추첨\, 15일 남은 자리\nhttps://hwarangca
@@ -292,46 +292,47 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jakcheonjeong-close-every@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270108T090000
-DTEND;TZID=Asia/Seoul:20270108T093000
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
 RRULE:FREQ=MONTHLY;BYMONTHDAY=8
 SUMMARY:예약 마감: 작천정별빛야영장
 DESCRIPTION:매월 6~8일 추첨\, 다음 달분\nhttps://camping.ulju.ul
  san.kr/ujcamping/index_main\n날짜는 바뀔 수 있어요. 공식 안
  내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/jakch
- eonjeong/
+ eonjeong/\n정확한 시각은 공식 안내에서 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:deungeok-close-every@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270108T090000
-DTEND;TZID=Asia/Seoul:20270108T093000
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
 RRULE:FREQ=MONTHLY;BYMONTHDAY=8
 SUMMARY:예약 마감: 등억알프스야영장
 DESCRIPTION:매월 6~8일 추첨\, 다음 달분\nhttps://camping.ulju.ul
  san.kr/ujcamping/index_main\n날짜는 바뀔 수 있어요. 공식 안
  내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/deung
- eok/
+ eok/\n정확한 시각은 공식 안내에서 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hwangbangsan-close-every@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270108T090000
-DTEND;TZID=Asia/Seoul:20270108T093000
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
 RRULE:FREQ=MONTHLY;BYMONTHDAY=8
 SUMMARY:예약 마감: 황방산 생태야영장
 DESCRIPTION:매월 6~8일 추첨\, 다음 달분\nhttps://camping.junggu.
  ulsan.kr/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
- 요.\n정리한 쪽: https://moheomgadeul.com/c/hwangbangsan/
+ 요.\n정리한 쪽: https://moheomgadeul.com/c/hwangbangsan/\n정확한
+  시각은 공식 안내에서 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:marino-close-every@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270109T090000
-DTEND;TZID=Asia/Seoul:20270109T093000
+DTSTART;TZID=Asia/Seoul:20270109T140000
+DTEND;TZID=Asia/Seoul:20270109T143000
 RRULE:FREQ=MONTHLY;BYMONTHDAY=9
 SUMMARY:예약 마감: 영도 마리노 오토캠핑장
 DESCRIPTION:매월 5~9일 추첨\, 다음 달분\nhttps://www.yeongdo.go.
@@ -443,11 +444,10 @@ DESCRIPTION:매월 6~8일 추첨\, 다음 달분\nhttps://camping.ulju.ul
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:kintex-open-every@camping.gadeul
+UID:kintex-open-shift-20270110@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270111T100000
-DTEND;TZID=Asia/Seoul:20270111T103000
-RRULE:FREQ=MONTHLY;BYMONTHDAY=10
+DTSTART:20270111T010000Z
+DTEND:20270111T013000Z
 SUMMARY:예약 시작: 킨텍스캠핑장
 DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
  .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내
@@ -470,35 +470,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gwanggyo-close-every@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270115T090000
-DTEND;TZID=Asia/Seoul:20270115T093000
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
 RRULE:FREQ=MONTHLY;BYMONTHDAY=15
 SUMMARY:예약 마감: 광교호수공원 가족캠핑장
 DESCRIPTION:매월 1~15일 추첨\, 다음 달분\nhttps://www.suwonudc.c
  o.kr/ggcamping/mainPage.do\n날짜는 바뀔 수 있어요. 공식 안
  내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/gwang
- gyo/
+ gyo/\n정확한 시각은 공식 안내에서 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:anseong-open-every@camping.gadeul
+UID:gongneung-open-shift-20270115@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270115T110000
-DTEND;TZID=Asia/Seoul:20270115T113000
-RRULE:FREQ=MONTHLY;BYMONTHDAY=15
-SUMMARY:예약 시작: 안성맞춤캠핑장
-DESCRIPTION:매월 15일 오전 11시\, 다음 달분\nhttps://www.anseon
- g.go.kr/tourPortal/camp/contents.do?mId=0105000000\n여는 날은 바뀔
-  수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:
- //moheomgadeul.com/c/anseong/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:gongneung-open-every@camping.gadeul
-DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270115T110000
-DTEND;TZID=Asia/Seoul:20270115T113000
-RRULE:FREQ=MONTHLY;BYMONTHDAY=15
+DTSTART:20270115T020000Z
+DTEND:20270115T023000Z
 SUMMARY:예약 시작: 공릉관광지 캠핑장
 DESCRIPTION:매월 15일 오전 11시\, 다음 달분\nhttps://nol.yanolj
  a.com/stay/domestic/10070096\n여는 날은 바뀔 수 있어요. 공식
@@ -533,6 +519,29 @@ DESCRIPTION:매월 25일 오후 8시\, 다음 달분\nhttps://www.jeongeu
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hantangang-open-shift-20270201@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270201T020000Z
+DTEND:20270201T023000Z
+SUMMARY:예약 시작: 한탄강관광지 오토캠핑장
+DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
+ .kr/pub/hantan_payguide.do\n여는 날은 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ha
+ ntangang/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oryu-open-shift-20270201@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270201T063000Z
+DTEND:20270201T070000Z
+SUMMARY:예약 시작: 경주 오류캠핑장
+DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
+ r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/oryu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:bonghwangsan-open-every@camping.gadeul
 DTSTAMP:20261226T000000Z
 DTSTART;TZID=Asia/Seoul:20270203T090000
@@ -546,36 +555,33 @@ DESCRIPTION:수요일 오전 9시\, 6주 뒤까지\nhttps://www.foresttri
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hwangmaesan-open-every@camping.gadeul
+UID:kintex-open-shift-20270210@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270208T090000
-DTEND;TZID=Asia/Seoul:20270208T093000
-RRULE:FREQ=MONTHLY;BYMONTH=2,3,4,5,6,7,8,9,10;BYMONTHDAY=8
-SUMMARY:예약 시작: 황매산 숲속야영장
-DESCRIPTION:매월 8~12일 추첨\, 다음 달분\nhttps://www.hc.go.kr/0
- 9464/09499/09500.web\n여는 날은 바뀔 수 있어요. 공식 안내
- 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/hwangmae
- san/
+DTSTART:20270210T010000Z
+DTEND:20270210T013000Z
+SUMMARY:예약 시작: 킨텍스캠핑장
+DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
+ .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/kintex/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hwangmaesan-close-every@camping.gadeul
+UID:gongneung-open-shift-20270215@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270212T090000
-DTEND;TZID=Asia/Seoul:20270212T093000
-RRULE:FREQ=MONTHLY;BYMONTH=2,3,4,5,6,7,8,9,10;BYMONTHDAY=12
-SUMMARY:예약 마감: 황매산 숲속야영장
-DESCRIPTION:매월 8~12일 추첨\, 다음 달분\nhttps://www.hc.go.kr/0
- 9464/09499/09500.web\n날짜는 바뀔 수 있어요. 공식 안내를 
- 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/hwangmaesan/
+DTSTART:20270215T020000Z
+DTEND:20270215T023000Z
+SUMMARY:예약 시작: 공릉관광지 캠핑장
+DESCRIPTION:매월 15일 오전 11시\, 다음 달분\nhttps://nol.yanolj
+ a.com/stay/domestic/10070096\n여는 날은 바뀔 수 있어요. 공식
+  안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/g
+ ongneung/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:gaetgol-open-every@camping.gadeul
+UID:gaetgol-open-shift-20270220@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270222T140000
-DTEND;TZID=Asia/Seoul:20270222T143000
-RRULE:FREQ=MONTHLY;BYMONTH=2,3,4,5,6,7,8,9,10;BYMONTHDAY=20
+DTSTART:20270222T050000Z
+DTEND:20270222T053000Z
 SUMMARY:예약 시작: 시흥갯골캠핑장
 DESCRIPTION:매월 20일 오후 2시\, 다음 달분\nhttps://nol.yanolja
  .com/stay/domestic/10070077\n여는 날은 바뀔 수 있어요. 공식 
@@ -594,6 +600,562 @@ DESCRIPTION:매월 1일 오전 10시\, 다음 달분\nhttps://jsimc.huyan
  g.co.kr:453/facility.asp?location=001&wloc=A01\n여는 날은 바뀔 수
   있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://mo
  heomgadeul.com/c/hwaam/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hantangang-open-shift-20270301@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270302T020000Z
+DTEND:20270302T023000Z
+SUMMARY:예약 시작: 한탄강관광지 오토캠핑장
+DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
+ .kr/pub/hantan_payguide.do\n여는 날은 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ha
+ ntangang/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oryu-open-shift-20270301@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270302T063000Z
+DTEND:20270302T070000Z
+SUMMARY:예약 시작: 경주 오류캠핑장
+DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
+ r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/oryu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kintex-open-shift-20270310@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270310T010000Z
+DTEND:20270310T013000Z
+SUMMARY:예약 시작: 킨텍스캠핑장
+DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
+ .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/kintex/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gongneung-open-shift-20270315@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270315T020000Z
+DTEND:20270315T023000Z
+SUMMARY:예약 시작: 공릉관광지 캠핑장
+DESCRIPTION:매월 15일 오전 11시\, 다음 달분\nhttps://nol.yanolj
+ a.com/stay/domestic/10070096\n여는 날은 바뀔 수 있어요. 공식
+  안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/g
+ ongneung/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gaetgol-open-shift-20270320@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270322T050000Z
+DTEND:20270322T053000Z
+SUMMARY:예약 시작: 시흥갯골캠핑장
+DESCRIPTION:매월 20일 오후 2시\, 다음 달분\nhttps://nol.yanolja
+ .com/stay/domestic/10070077\n여는 날은 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ga
+ etgol/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hantangang-open-shift-20270401@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270401T020000Z
+DTEND:20270401T023000Z
+SUMMARY:예약 시작: 한탄강관광지 오토캠핑장
+DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
+ .kr/pub/hantan_payguide.do\n여는 날은 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ha
+ ntangang/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oryu-open-shift-20270401@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270401T063000Z
+DTEND:20270401T070000Z
+SUMMARY:예약 시작: 경주 오류캠핑장
+DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
+ r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/oryu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kintex-open-shift-20270410@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270412T010000Z
+DTEND:20270412T013000Z
+SUMMARY:예약 시작: 킨텍스캠핑장
+DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
+ .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/kintex/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gongneung-open-shift-20270415@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270415T020000Z
+DTEND:20270415T023000Z
+SUMMARY:예약 시작: 공릉관광지 캠핑장
+DESCRIPTION:매월 15일 오전 11시\, 다음 달분\nhttps://nol.yanolj
+ a.com/stay/domestic/10070096\n여는 날은 바뀔 수 있어요. 공식
+  안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/g
+ ongneung/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gaetgol-open-shift-20270420@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270420T050000Z
+DTEND:20270420T053000Z
+SUMMARY:예약 시작: 시흥갯골캠핑장
+DESCRIPTION:매월 20일 오후 2시\, 다음 달분\nhttps://nol.yanolja
+ .com/stay/domestic/10070077\n여는 날은 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ga
+ etgol/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hantangang-open-shift-20270501@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270504T020000Z
+DTEND:20270504T023000Z
+SUMMARY:예약 시작: 한탄강관광지 오토캠핑장
+DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
+ .kr/pub/hantan_payguide.do\n여는 날은 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ha
+ ntangang/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oryu-open-shift-20270501@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270504T063000Z
+DTEND:20270504T070000Z
+SUMMARY:예약 시작: 경주 오류캠핑장
+DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
+ r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/oryu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kintex-open-shift-20270510@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270510T010000Z
+DTEND:20270510T013000Z
+SUMMARY:예약 시작: 킨텍스캠핑장
+DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
+ .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/kintex/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gongneung-open-shift-20270515@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270517T020000Z
+DTEND:20270517T023000Z
+SUMMARY:예약 시작: 공릉관광지 캠핑장
+DESCRIPTION:매월 15일 오전 11시\, 다음 달분\nhttps://nol.yanolj
+ a.com/stay/domestic/10070096\n여는 날은 바뀔 수 있어요. 공식
+  안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/g
+ ongneung/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gaetgol-open-shift-20270520@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270520T050000Z
+DTEND:20270520T053000Z
+SUMMARY:예약 시작: 시흥갯골캠핑장
+DESCRIPTION:매월 20일 오후 2시\, 다음 달분\nhttps://nol.yanolja
+ .com/stay/domestic/10070077\n여는 날은 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ga
+ etgol/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hantangang-open-shift-20270601@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270601T020000Z
+DTEND:20270601T023000Z
+SUMMARY:예약 시작: 한탄강관광지 오토캠핑장
+DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
+ .kr/pub/hantan_payguide.do\n여는 날은 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ha
+ ntangang/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oryu-open-shift-20270601@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270601T063000Z
+DTEND:20270601T070000Z
+SUMMARY:예약 시작: 경주 오류캠핑장
+DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
+ r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/oryu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kintex-open-shift-20270610@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270610T010000Z
+DTEND:20270610T013000Z
+SUMMARY:예약 시작: 킨텍스캠핑장
+DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
+ .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/kintex/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gongneung-open-shift-20270615@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270615T020000Z
+DTEND:20270615T023000Z
+SUMMARY:예약 시작: 공릉관광지 캠핑장
+DESCRIPTION:매월 15일 오전 11시\, 다음 달분\nhttps://nol.yanolj
+ a.com/stay/domestic/10070096\n여는 날은 바뀔 수 있어요. 공식
+  안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/g
+ ongneung/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gaetgol-open-shift-20270620@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270621T050000Z
+DTEND:20270621T053000Z
+SUMMARY:예약 시작: 시흥갯골캠핑장
+DESCRIPTION:매월 20일 오후 2시\, 다음 달분\nhttps://nol.yanolja
+ .com/stay/domestic/10070077\n여는 날은 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ga
+ etgol/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hantangang-open-shift-20270701@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270701T020000Z
+DTEND:20270701T023000Z
+SUMMARY:예약 시작: 한탄강관광지 오토캠핑장
+DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
+ .kr/pub/hantan_payguide.do\n여는 날은 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ha
+ ntangang/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oryu-open-shift-20270701@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270701T063000Z
+DTEND:20270701T070000Z
+SUMMARY:예약 시작: 경주 오류캠핑장
+DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
+ r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/oryu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kintex-open-shift-20270710@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270712T010000Z
+DTEND:20270712T013000Z
+SUMMARY:예약 시작: 킨텍스캠핑장
+DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
+ .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/kintex/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gongneung-open-shift-20270715@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270715T020000Z
+DTEND:20270715T023000Z
+SUMMARY:예약 시작: 공릉관광지 캠핑장
+DESCRIPTION:매월 15일 오전 11시\, 다음 달분\nhttps://nol.yanolj
+ a.com/stay/domestic/10070096\n여는 날은 바뀔 수 있어요. 공식
+  안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/g
+ ongneung/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gaetgol-open-shift-20270720@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270720T050000Z
+DTEND:20270720T053000Z
+SUMMARY:예약 시작: 시흥갯골캠핑장
+DESCRIPTION:매월 20일 오후 2시\, 다음 달분\nhttps://nol.yanolja
+ .com/stay/domestic/10070077\n여는 날은 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ga
+ etgol/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hantangang-open-shift-20270801@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270802T020000Z
+DTEND:20270802T023000Z
+SUMMARY:예약 시작: 한탄강관광지 오토캠핑장
+DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
+ .kr/pub/hantan_payguide.do\n여는 날은 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ha
+ ntangang/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oryu-open-shift-20270801@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270802T063000Z
+DTEND:20270802T070000Z
+SUMMARY:예약 시작: 경주 오류캠핑장
+DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
+ r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/oryu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kintex-open-shift-20270810@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270810T010000Z
+DTEND:20270810T013000Z
+SUMMARY:예약 시작: 킨텍스캠핑장
+DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
+ .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/kintex/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gongneung-open-shift-20270815@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270817T020000Z
+DTEND:20270817T023000Z
+SUMMARY:예약 시작: 공릉관광지 캠핑장
+DESCRIPTION:매월 15일 오전 11시\, 다음 달분\nhttps://nol.yanolj
+ a.com/stay/domestic/10070096\n여는 날은 바뀔 수 있어요. 공식
+  안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/g
+ ongneung/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gaetgol-open-shift-20270820@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270820T050000Z
+DTEND:20270820T053000Z
+SUMMARY:예약 시작: 시흥갯골캠핑장
+DESCRIPTION:매월 20일 오후 2시\, 다음 달분\nhttps://nol.yanolja
+ .com/stay/domestic/10070077\n여는 날은 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ga
+ etgol/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hantangang-open-shift-20270901@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270901T020000Z
+DTEND:20270901T023000Z
+SUMMARY:예약 시작: 한탄강관광지 오토캠핑장
+DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
+ .kr/pub/hantan_payguide.do\n여는 날은 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ha
+ ntangang/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oryu-open-shift-20270901@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270901T063000Z
+DTEND:20270901T070000Z
+SUMMARY:예약 시작: 경주 오류캠핑장
+DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
+ r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/oryu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kintex-open-shift-20270910@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270910T010000Z
+DTEND:20270910T013000Z
+SUMMARY:예약 시작: 킨텍스캠핑장
+DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
+ .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/kintex/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gongneung-open-shift-20270915@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270917T020000Z
+DTEND:20270917T023000Z
+SUMMARY:예약 시작: 공릉관광지 캠핑장
+DESCRIPTION:매월 15일 오전 11시\, 다음 달분\nhttps://nol.yanolj
+ a.com/stay/domestic/10070096\n여는 날은 바뀔 수 있어요. 공식
+  안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/g
+ ongneung/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gaetgol-open-shift-20270920@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270920T050000Z
+DTEND:20270920T053000Z
+SUMMARY:예약 시작: 시흥갯골캠핑장
+DESCRIPTION:매월 20일 오후 2시\, 다음 달분\nhttps://nol.yanolja
+ .com/stay/domestic/10070077\n여는 날은 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ga
+ etgol/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hantangang-open-shift-20271001@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20271001T020000Z
+DTEND:20271001T023000Z
+SUMMARY:예약 시작: 한탄강관광지 오토캠핑장
+DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
+ .kr/pub/hantan_payguide.do\n여는 날은 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ha
+ ntangang/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oryu-open-shift-20271001@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20271001T063000Z
+DTEND:20271001T070000Z
+SUMMARY:예약 시작: 경주 오류캠핑장
+DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
+ r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/oryu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kintex-open-shift-20271010@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20271012T010000Z
+DTEND:20271012T013000Z
+SUMMARY:예약 시작: 킨텍스캠핑장
+DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
+ .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/kintex/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gongneung-open-shift-20271015@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20271015T020000Z
+DTEND:20271015T023000Z
+SUMMARY:예약 시작: 공릉관광지 캠핑장
+DESCRIPTION:매월 15일 오전 11시\, 다음 달분\nhttps://nol.yanolj
+ a.com/stay/domestic/10070096\n여는 날은 바뀔 수 있어요. 공식
+  안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/g
+ ongneung/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gaetgol-open-shift-20271020@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20271020T050000Z
+DTEND:20271020T053000Z
+SUMMARY:예약 시작: 시흥갯골캠핑장
+DESCRIPTION:매월 20일 오후 2시\, 다음 달분\nhttps://nol.yanolja
+ .com/stay/domestic/10070077\n여는 날은 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ga
+ etgol/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hantangang-open-shift-20271101@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20271101T020000Z
+DTEND:20271101T023000Z
+SUMMARY:예약 시작: 한탄강관광지 오토캠핑장
+DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
+ .kr/pub/hantan_payguide.do\n여는 날은 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ha
+ ntangang/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oryu-open-shift-20271101@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20271101T063000Z
+DTEND:20271101T070000Z
+SUMMARY:예약 시작: 경주 오류캠핑장
+DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
+ r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/oryu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kintex-open-shift-20271110@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20271110T010000Z
+DTEND:20271110T013000Z
+SUMMARY:예약 시작: 킨텍스캠핑장
+DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
+ .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/kintex/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gongneung-open-shift-20271115@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20271115T020000Z
+DTEND:20271115T023000Z
+SUMMARY:예약 시작: 공릉관광지 캠핑장
+DESCRIPTION:매월 15일 오전 11시\, 다음 달분\nhttps://nol.yanolj
+ a.com/stay/domestic/10070096\n여는 날은 바뀔 수 있어요. 공식
+  안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/g
+ ongneung/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hantangang-open-shift-20271201@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20271201T020000Z
+DTEND:20271201T023000Z
+SUMMARY:예약 시작: 한탄강관광지 오토캠핑장
+DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
+ .kr/pub/hantan_payguide.do\n여는 날은 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ha
+ ntangang/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oryu-open-shift-20271201@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20271201T063000Z
+DTEND:20271201T070000Z
+SUMMARY:예약 시작: 경주 오류캠핑장
+DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
+ r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/oryu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kintex-open-shift-20271210@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20271210T010000Z
+DTEND:20271210T013000Z
+SUMMARY:예약 시작: 킨텍스캠핑장
+DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
+ .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/kintex/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gongneung-open-shift-20271215@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20271215T020000Z
+DTEND:20271215T023000Z
+SUMMARY:예약 시작: 공릉관광지 캠핑장
+DESCRIPTION:매월 15일 오전 11시\, 다음 달분\nhttps://nol.yanolj
+ a.com/stay/domestic/10070096\n여는 날은 바뀔 수 있어요. 공식
+  안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/g
+ ongneung/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

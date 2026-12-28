@@ -2,7 +2,7 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
-X-WR-CALNAME:모험가들 울산 캠핑장 예약
+X-WR-CALNAME:모험가들 울산 캠핑장 예약일과 가격
 BEGIN:VTIMEZONE
 TZID:Asia/Seoul
 BEGIN:STANDARD
@@ -77,63 +77,66 @@ END:VEVENT
 BEGIN:VEVENT
 UID:iphwasan-close-every@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270108T090000
-DTEND;TZID=Asia/Seoul:20270108T093000
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
 RRULE:FREQ=MONTHLY;BYMONTHDAY=8
 SUMMARY:예약 마감: 입화산 제2오토야영장
 DESCRIPTION:매월 6~8일 추첨\, 다음 달분\nhttps://camping.junggu.
  ulsan.kr/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
- 요.\n정리한 쪽: https://moheomgadeul.com/c/iphwasan/
+ 요.\n정리한 쪽: https://moheomgadeul.com/c/iphwasan/\n정확한 시
+ 각은 공식 안내에서 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jakcheonjeong-close-every@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270108T090000
-DTEND;TZID=Asia/Seoul:20270108T093000
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
 RRULE:FREQ=MONTHLY;BYMONTHDAY=8
 SUMMARY:예약 마감: 작천정별빛야영장
 DESCRIPTION:매월 6~8일 추첨\, 다음 달분\nhttps://camping.ulju.ul
  san.kr/ujcamping/index_main\n날짜는 바뀔 수 있어요. 공식 안
  내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/jakch
- eonjeong/
+ eonjeong/\n정확한 시각은 공식 안내에서 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:deungeok-close-every@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270108T090000
-DTEND;TZID=Asia/Seoul:20270108T093000
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
 RRULE:FREQ=MONTHLY;BYMONTHDAY=8
 SUMMARY:예약 마감: 등억알프스야영장
 DESCRIPTION:매월 6~8일 추첨\, 다음 달분\nhttps://camping.ulju.ul
  san.kr/ujcamping/index_main\n날짜는 바뀔 수 있어요. 공식 안
  내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/deung
- eok/
+ eok/\n정확한 시각은 공식 안내에서 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:taehwayeon-close-every@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270108T090000
-DTEND;TZID=Asia/Seoul:20270108T093000
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
 RRULE:FREQ=MONTHLY;BYMONTHDAY=8
 SUMMARY:예약 마감: 태화연 야영장
 DESCRIPTION:매월 6~8일 추첨\, 다음 달분\nhttps://camping.junggu.
  ulsan.kr/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
- 요.\n정리한 쪽: https://moheomgadeul.com/c/taehwayeon/
+ 요.\n정리한 쪽: https://moheomgadeul.com/c/taehwayeon/\n정확한 
+ 시각은 공식 안내에서 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hwangbangsan-close-every@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270108T090000
-DTEND;TZID=Asia/Seoul:20270108T093000
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
 RRULE:FREQ=MONTHLY;BYMONTHDAY=8
 SUMMARY:예약 마감: 황방산 생태야영장
 DESCRIPTION:매월 6~8일 추첨\, 다음 달분\nhttps://camping.junggu.
  ulsan.kr/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
- 요.\n정리한 쪽: https://moheomgadeul.com/c/hwangbangsan/
+ 요.\n정리한 쪽: https://moheomgadeul.com/c/hwangbangsan/\n정확한
+  시각은 공식 안내에서 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

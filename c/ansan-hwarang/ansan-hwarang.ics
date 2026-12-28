@@ -15,44 +15,44 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:ansan-hwarang-open-every@camping.gadeul
 DTSTAMP:20261225T000000Z
-DTSTART;TZID=Asia/Seoul:20270101T090000
-DTEND;TZID=Asia/Seoul:20270101T093000
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
 RRULE:FREQ=MONTHLY;BYMONTHDAY=1
 SUMMARY:예약 시작: 안산화랑오토캠핑장
 DESCRIPTION:매월 1~7일 추첨\, 15일 남은 자리\nhttps://hwarangca
  mp.ansanuc.net/index.do\n여는 날은 바뀔 수 있어요. 공식 안
  내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ansan
- -hwarang/
+ -hwarang/\n정확한 시각은 공식 안내에서 확인하세요.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:예약 시작: 안산화랑오토캠핑장
-TRIGGER:PT0M
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ansan-hwarang-close-every@camping.gadeul
 DTSTAMP:20261225T000000Z
-DTSTART;TZID=Asia/Seoul:20270107T090000
-DTEND;TZID=Asia/Seoul:20270107T093000
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
 RRULE:FREQ=MONTHLY;BYMONTHDAY=7
 SUMMARY:예약 마감: 안산화랑오토캠핑장
 DESCRIPTION:매월 1~7일 추첨\, 15일 남은 자리\nhttps://hwarangca
  mp.ansanuc.net/index.do\n날짜는 바뀔 수 있어요. 공식 안내
  를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ansan-hw
- arang/
+ arang/\n정확한 시각은 공식 안내에서 확인하세요.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:예약 마감: 안산화랑오토캠핑장
-TRIGGER:PT0M
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ansan-hwarang-then8-every@camping.gadeul
 DTSTAMP:20261225T000000Z
-DTSTART;TZID=Asia/Seoul:20270108T090000
-DTEND;TZID=Asia/Seoul:20270108T093000
+DTSTART;TZID=Asia/Seoul:20270108T100000
+DTEND;TZID=Asia/Seoul:20270108T103000
 RRULE:FREQ=MONTHLY;BYMONTHDAY=8
 SUMMARY:추첨 발표: 안산화랑오토캠핑장
 DESCRIPTION:매월 1~7일 추첨\, 15일 남은 자리\nhttps://hwarangca
@@ -63,7 +63,12 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:추첨 발표: 안산화랑오토캠핑장
-TRIGGER:PT0M
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:추첨 발표: 안산화랑오토캠핑장
+TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

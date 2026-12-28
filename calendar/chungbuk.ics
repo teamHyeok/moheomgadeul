@@ -2,7 +2,7 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
-X-WR-CALNAME:모험가들 충북 캠핑장 예약
+X-WR-CALNAME:모험가들 충북 캠핑장 예약일과 가격
 BEGIN:VTIMEZONE
 TZID:Asia/Seoul
 BEGIN:STANDARD
@@ -15,13 +15,14 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:munam-open-every@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270101T090000
-DTEND;TZID=Asia/Seoul:20270101T093000
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
 RRULE:FREQ=MONTHLY;BYMONTHDAY=1
 SUMMARY:예약 시작: 문암생태공원 캠핑장
 DESCRIPTION:매월 1일\, 다음 달분\nhttps://munam.cheongju.go.kr/res
  ervation/reserve.jsp\n여는 날은 바뀔 수 있어요. 공식 안내
- 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/munam/
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/munam/\n
+ 정확한 시각은 공식 안내에서 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

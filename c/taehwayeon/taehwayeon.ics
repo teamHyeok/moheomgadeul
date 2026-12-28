@@ -37,18 +37,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:taehwayeon-close-every@camping.gadeul
 DTSTAMP:20261225T000000Z
-DTSTART;TZID=Asia/Seoul:20270108T090000
-DTEND;TZID=Asia/Seoul:20270108T093000
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
 RRULE:FREQ=MONTHLY;BYMONTHDAY=8
 SUMMARY:예약 마감: 태화연 야영장
 DESCRIPTION:매월 6~8일 추첨\, 다음 달분\nhttps://camping.junggu.
  ulsan.kr/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
- 요.\n정리한 쪽: https://moheomgadeul.com/c/taehwayeon/
+ 요.\n정리한 쪽: https://moheomgadeul.com/c/taehwayeon/\n정확한 
+ 시각은 공식 안내에서 확인하세요.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:예약 마감: 태화연 야영장
-TRIGGER:PT0M
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

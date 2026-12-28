@@ -9,9 +9,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270315
 SUMMARY:캠핑&피크닉페어
-DESCRIPTION:https://campingfair.co.kr/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.c
- om/c/campingfair/
+DESCRIPTION:일산 킨텍스\nhttps://campingfair.co.kr/\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://moheomgadeul.com/c/campingfair/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

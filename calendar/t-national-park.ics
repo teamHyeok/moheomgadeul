@@ -1,0 +1,150 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:모험가들 국립공원 야영장 · 대피소 예약
+BEGIN:VEVENT
+UID:knps-lottery-open-shift-20270201@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:예약 시작: 국립공원 야영장 추첨
+DESCRIPTION:짝수 달 1일에 시작\nhttps://reservation.knps.or.kr/res
+ ervation/selectCampLottery.do\n여는 날은 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/
+ c/knps-lottery/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:knps-shelter-open-shift-20270201@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:예약 시작: 국립공원 대피소
+DESCRIPTION:짝수 달 1일에 추첨 시작\nhttps://reservation.knps.or
+ .kr/reservation/shelter/searchSimpleShelterReservation.do\n여는 날은
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://moheomgadeul.com/c/knps-shelter/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:knps-lottery-open-shift-20270401@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:예약 시작: 국립공원 야영장 추첨
+DESCRIPTION:짝수 달 1일에 시작\nhttps://reservation.knps.or.kr/res
+ ervation/selectCampLottery.do\n여는 날은 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/
+ c/knps-lottery/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:knps-shelter-open-shift-20270401@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:예약 시작: 국립공원 대피소
+DESCRIPTION:짝수 달 1일에 추첨 시작\nhttps://reservation.knps.or
+ .kr/reservation/shelter/searchSimpleShelterReservation.do\n여는 날은
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://moheomgadeul.com/c/knps-shelter/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:knps-lottery-open-shift-20270601@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:예약 시작: 국립공원 야영장 추첨
+DESCRIPTION:짝수 달 1일에 시작\nhttps://reservation.knps.or.kr/res
+ ervation/selectCampLottery.do\n여는 날은 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/
+ c/knps-lottery/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:knps-shelter-open-shift-20270601@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:예약 시작: 국립공원 대피소
+DESCRIPTION:짝수 달 1일에 추첨 시작\nhttps://reservation.knps.or
+ .kr/reservation/shelter/searchSimpleShelterReservation.do\n여는 날은
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://moheomgadeul.com/c/knps-shelter/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:knps-lottery-open-shift-20270801@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:예약 시작: 국립공원 야영장 추첨
+DESCRIPTION:짝수 달 1일에 시작\nhttps://reservation.knps.or.kr/res
+ ervation/selectCampLottery.do\n여는 날은 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/
+ c/knps-lottery/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:knps-shelter-open-shift-20270801@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:예약 시작: 국립공원 대피소
+DESCRIPTION:짝수 달 1일에 추첨 시작\nhttps://reservation.knps.or
+ .kr/reservation/shelter/searchSimpleShelterReservation.do\n여는 날은
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://moheomgadeul.com/c/knps-shelter/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:knps-lottery-open-shift-20271001@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:예약 시작: 국립공원 야영장 추첨
+DESCRIPTION:짝수 달 1일에 시작\nhttps://reservation.knps.or.kr/res
+ ervation/selectCampLottery.do\n여는 날은 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/
+ c/knps-lottery/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:knps-shelter-open-shift-20271001@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:예약 시작: 국립공원 대피소
+DESCRIPTION:짝수 달 1일에 추첨 시작\nhttps://reservation.knps.or
+ .kr/reservation/shelter/searchSimpleShelterReservation.do\n여는 날은
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://moheomgadeul.com/c/knps-shelter/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:knps-lottery-open-shift-20271201@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:예약 시작: 국립공원 야영장 추첨
+DESCRIPTION:짝수 달 1일에 시작\nhttps://reservation.knps.or.kr/res
+ ervation/selectCampLottery.do\n여는 날은 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/
+ c/knps-lottery/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:knps-shelter-open-shift-20271201@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:예약 시작: 국립공원 대피소
+DESCRIPTION:짝수 달 1일에 추첨 시작\nhttps://reservation.knps.or
+ .kr/reservation/shelter/searchSimpleShelterReservation.do\n여는 날은
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://moheomgadeul.com/c/knps-shelter/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

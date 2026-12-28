@@ -2,7 +2,7 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
-X-WR-CALNAME:모험가들 경북 캠핑장 예약
+X-WR-CALNAME:모험가들 경북 캠핑장 예약일과 가격
 BEGIN:VTIMEZONE
 TZID:Asia/Seoul
 BEGIN:STANDARD
@@ -63,11 +63,43 @@ DESCRIPTION:매월 2일 오전 10시\, 다음 달분\nhttps://www.gmuc.or
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:oryu-open-every@camping.gadeul
+UID:oryu-open-shift-20270101@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270104T153000
-DTEND;TZID=Asia/Seoul:20270104T160000
-RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+DTSTART:20270104T063000Z
+DTEND:20270104T070000Z
+SUMMARY:예약 시작: 경주 오류캠핑장
+DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
+ r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/oryu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oryu-open-shift-20270201@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270201T063000Z
+DTEND:20270201T070000Z
+SUMMARY:예약 시작: 경주 오류캠핑장
+DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
+ r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/oryu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oryu-open-shift-20270301@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270302T063000Z
+DTEND:20270302T070000Z
+SUMMARY:예약 시작: 경주 오류캠핑장
+DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
+ r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/oryu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oryu-open-shift-20270401@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270401T063000Z
+DTEND:20270401T070000Z
 SUMMARY:예약 시작: 경주 오류캠핑장
 DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
  r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
@@ -85,6 +117,94 @@ DESCRIPTION:매월 1일 오전 9시\, 다음 달분\nhttps://www.foresttr
  ip.go.kr/indvz/main.do?hmpgId=ID02030027\n여는 날은 바뀔 수 있
  어요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheom
  gadeul.com/c/tohamsan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oryu-open-shift-20270501@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270504T063000Z
+DTEND:20270504T070000Z
+SUMMARY:예약 시작: 경주 오류캠핑장
+DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
+ r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/oryu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oryu-open-shift-20270601@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270601T063000Z
+DTEND:20270601T070000Z
+SUMMARY:예약 시작: 경주 오류캠핑장
+DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
+ r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/oryu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oryu-open-shift-20270701@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270701T063000Z
+DTEND:20270701T070000Z
+SUMMARY:예약 시작: 경주 오류캠핑장
+DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
+ r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/oryu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oryu-open-shift-20270801@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270802T063000Z
+DTEND:20270802T070000Z
+SUMMARY:예약 시작: 경주 오류캠핑장
+DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
+ r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/oryu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oryu-open-shift-20270901@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270901T063000Z
+DTEND:20270901T070000Z
+SUMMARY:예약 시작: 경주 오류캠핑장
+DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
+ r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/oryu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oryu-open-shift-20271001@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20271001T063000Z
+DTEND:20271001T070000Z
+SUMMARY:예약 시작: 경주 오류캠핑장
+DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
+ r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/oryu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oryu-open-shift-20271101@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20271101T063000Z
+DTEND:20271101T070000Z
+SUMMARY:예약 시작: 경주 오류캠핑장
+DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
+ r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/oryu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oryu-open-shift-20271201@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20271201T063000Z
+DTEND:20271201T070000Z
+SUMMARY:예약 시작: 경주 오류캠핑장
+DESCRIPTION:매월 1일 오후 3시 30분\, 다음 달분\nhttps://orcp.o
+ r.kr/main/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/oryu/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

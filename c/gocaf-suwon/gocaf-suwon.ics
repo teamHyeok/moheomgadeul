@@ -9,9 +9,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270329
 SUMMARY:고카프 수원
-DESCRIPTION:https://www.caf.co.kr/exhibition-info/\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://moh
- eomgadeul.com/c/gocaf-suwon/
+DESCRIPTION:수원메쎄\nhttps://www.caf.co.kr/exhibition-info/\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://moheomgadeul.com/c/gocaf-suwon/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -30,9 +30,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270621
 SUMMARY:고카프 수원
-DESCRIPTION:https://www.caf.co.kr/exhibition-info/\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://moh
- eomgadeul.com/c/gocaf-suwon/
+DESCRIPTION:수원메쎄\nhttps://www.caf.co.kr/exhibition-info/\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://moheomgadeul.com/c/gocaf-suwon/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -51,9 +51,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270830
 SUMMARY:고카프 수원
-DESCRIPTION:https://www.caf.co.kr/exhibition-info/\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://moh
- eomgadeul.com/c/gocaf-suwon/
+DESCRIPTION:수원메쎄\nhttps://www.caf.co.kr/exhibition-info/\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://moheomgadeul.com/c/gocaf-suwon/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

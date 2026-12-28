@@ -2,7 +2,7 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
-X-WR-CALNAME:모험가들 텐트 빌려주는 캠핑장 예약일
+X-WR-CALNAME:모험가들 텐트 대여 캠핑장 예약일
 BEGIN:VTIMEZONE
 TZID:Asia/Seoul
 BEGIN:STANDARD
@@ -28,14 +28,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gwanggyo-close-every@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270115T090000
-DTEND;TZID=Asia/Seoul:20270115T093000
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
 RRULE:FREQ=MONTHLY;BYMONTHDAY=15
 SUMMARY:예약 마감: 광교호수공원 가족캠핑장
 DESCRIPTION:매월 1~15일 추첨\, 다음 달분\nhttps://www.suwonudc.c
  o.kr/ggcamping/mainPage.do\n날짜는 바뀔 수 있어요. 공식 안
  내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/gwang
- gyo/
+ gyo/\n정확한 시각은 공식 안내에서 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -52,11 +52,10 @@ DESCRIPTION:매월 5일 오전 10시\, 다음 달분\nhttps://camp.xticke
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:seoul-grand-park-open-every@camping.gadeul
+UID:seoul-grand-park-open-shift-20270315@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270315T140000
-DTEND;TZID=Asia/Seoul:20270315T143000
-RRULE:FREQ=MONTHLY;BYMONTH=3,4,5,6,7,8,9,10;BYMONTHDAY=15
+DTSTART:20270315T050000Z
+DTEND:20270315T053000Z
 SUMMARY:예약 시작: 서울대공원캠핑장
 DESCRIPTION:매월 15일 오후 2시\, 다음 달분\nhttps://www.seoul.g
  o.kr/storyw/campingjang/park.do\n여는 날은 바뀔 수 있어요. 공
@@ -101,6 +100,90 @@ DESCRIPTION:매월 20일 오후 2시\, 다음 달분\nhttps://nol.yanolja
  .com/stay/domestic/10070092\n여는 날은 바뀔 수 있어요. 공식 
  안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/se
  oulcamp-seocheon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seoul-grand-park-open-shift-20270415@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270415T050000Z
+DTEND:20270415T053000Z
+SUMMARY:예약 시작: 서울대공원캠핑장
+DESCRIPTION:매월 15일 오후 2시\, 다음 달분\nhttps://www.seoul.g
+ o.kr/storyw/campingjang/park.do\n여는 날은 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/
+ c/seoul-grand-park/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seoul-grand-park-open-shift-20270515@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270517T050000Z
+DTEND:20270517T053000Z
+SUMMARY:예약 시작: 서울대공원캠핑장
+DESCRIPTION:매월 15일 오후 2시\, 다음 달분\nhttps://www.seoul.g
+ o.kr/storyw/campingjang/park.do\n여는 날은 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/
+ c/seoul-grand-park/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seoul-grand-park-open-shift-20270615@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270615T050000Z
+DTEND:20270615T053000Z
+SUMMARY:예약 시작: 서울대공원캠핑장
+DESCRIPTION:매월 15일 오후 2시\, 다음 달분\nhttps://www.seoul.g
+ o.kr/storyw/campingjang/park.do\n여는 날은 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/
+ c/seoul-grand-park/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seoul-grand-park-open-shift-20270715@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270715T050000Z
+DTEND:20270715T053000Z
+SUMMARY:예약 시작: 서울대공원캠핑장
+DESCRIPTION:매월 15일 오후 2시\, 다음 달분\nhttps://www.seoul.g
+ o.kr/storyw/campingjang/park.do\n여는 날은 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/
+ c/seoul-grand-park/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seoul-grand-park-open-shift-20270815@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270817T050000Z
+DTEND:20270817T053000Z
+SUMMARY:예약 시작: 서울대공원캠핑장
+DESCRIPTION:매월 15일 오후 2시\, 다음 달분\nhttps://www.seoul.g
+ o.kr/storyw/campingjang/park.do\n여는 날은 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/
+ c/seoul-grand-park/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seoul-grand-park-open-shift-20270915@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270917T050000Z
+DTEND:20270917T053000Z
+SUMMARY:예약 시작: 서울대공원캠핑장
+DESCRIPTION:매월 15일 오후 2시\, 다음 달분\nhttps://www.seoul.g
+ o.kr/storyw/campingjang/park.do\n여는 날은 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/
+ c/seoul-grand-park/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seoul-grand-park-open-shift-20271015@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20271015T050000Z
+DTEND:20271015T053000Z
+SUMMARY:예약 시작: 서울대공원캠핑장
+DESCRIPTION:매월 15일 오후 2시\, 다음 달분\nhttps://www.seoul.g
+ o.kr/storyw/campingjang/park.do\n여는 날은 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/
+ c/seoul-grand-park/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

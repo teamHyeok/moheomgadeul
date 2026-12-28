@@ -3,21 +3,253 @@ VERSION:2.0
 PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:연천세계캠핑체험존
-BEGIN:VTIMEZONE
-TZID:Asia/Seoul
-BEGIN:STANDARD
-DTSTART:19700101T000000
-TZOFFSETFROM:+0900
-TZOFFSETTO:+0900
-TZNAME:KST
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
-UID:yeoncheon-wcz-open-every@camping.gadeul
+UID:yeoncheon-wcz-open-shift-20270101@camping.gadeul
 DTSTAMP:20261225T000000Z
-DTSTART;TZID=Asia/Seoul:20270104T110000
-DTEND;TZID=Asia/Seoul:20270104T113000
-RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+DTSTART:20270104T020000Z
+DTEND:20270104T023000Z
+SUMMARY:예약 시작: 연천세계캠핑체험존
+DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
+ .kr/pub/wcz_guide.do\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/yeoncheo
+ n-wcz/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 연천세계캠핑체험존
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 연천세계캠핑체험존
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yeoncheon-wcz-open-shift-20270201@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270201T020000Z
+DTEND:20270201T023000Z
+SUMMARY:예약 시작: 연천세계캠핑체험존
+DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
+ .kr/pub/wcz_guide.do\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/yeoncheo
+ n-wcz/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 연천세계캠핑체험존
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 연천세계캠핑체험존
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yeoncheon-wcz-open-shift-20270301@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270302T020000Z
+DTEND:20270302T023000Z
+SUMMARY:예약 시작: 연천세계캠핑체험존
+DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
+ .kr/pub/wcz_guide.do\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/yeoncheo
+ n-wcz/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 연천세계캠핑체험존
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 연천세계캠핑체험존
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yeoncheon-wcz-open-shift-20270401@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270401T020000Z
+DTEND:20270401T023000Z
+SUMMARY:예약 시작: 연천세계캠핑체험존
+DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
+ .kr/pub/wcz_guide.do\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/yeoncheo
+ n-wcz/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 연천세계캠핑체험존
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 연천세계캠핑체험존
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yeoncheon-wcz-open-shift-20270501@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270504T020000Z
+DTEND:20270504T023000Z
+SUMMARY:예약 시작: 연천세계캠핑체험존
+DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
+ .kr/pub/wcz_guide.do\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/yeoncheo
+ n-wcz/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 연천세계캠핑체험존
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 연천세계캠핑체험존
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yeoncheon-wcz-open-shift-20270601@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270601T020000Z
+DTEND:20270601T023000Z
+SUMMARY:예약 시작: 연천세계캠핑체험존
+DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
+ .kr/pub/wcz_guide.do\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/yeoncheo
+ n-wcz/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 연천세계캠핑체험존
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 연천세계캠핑체험존
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yeoncheon-wcz-open-shift-20270701@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270701T020000Z
+DTEND:20270701T023000Z
+SUMMARY:예약 시작: 연천세계캠핑체험존
+DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
+ .kr/pub/wcz_guide.do\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/yeoncheo
+ n-wcz/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 연천세계캠핑체험존
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 연천세계캠핑체험존
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yeoncheon-wcz-open-shift-20270801@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270802T020000Z
+DTEND:20270802T023000Z
+SUMMARY:예약 시작: 연천세계캠핑체험존
+DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
+ .kr/pub/wcz_guide.do\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/yeoncheo
+ n-wcz/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 연천세계캠핑체험존
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 연천세계캠핑체험존
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yeoncheon-wcz-open-shift-20270901@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270901T020000Z
+DTEND:20270901T023000Z
+SUMMARY:예약 시작: 연천세계캠핑체험존
+DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
+ .kr/pub/wcz_guide.do\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/yeoncheo
+ n-wcz/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 연천세계캠핑체험존
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 연천세계캠핑체험존
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yeoncheon-wcz-open-shift-20271001@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20271001T020000Z
+DTEND:20271001T023000Z
+SUMMARY:예약 시작: 연천세계캠핑체험존
+DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
+ .kr/pub/wcz_guide.do\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/yeoncheo
+ n-wcz/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 연천세계캠핑체험존
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 연천세계캠핑체험존
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yeoncheon-wcz-open-shift-20271101@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20271101T020000Z
+DTEND:20271101T023000Z
+SUMMARY:예약 시작: 연천세계캠핑체험존
+DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
+ .kr/pub/wcz_guide.do\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/yeoncheo
+ n-wcz/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 연천세계캠핑체험존
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 연천세계캠핑체험존
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yeoncheon-wcz-open-shift-20271201@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20271201T020000Z
+DTEND:20271201T023000Z
 SUMMARY:예약 시작: 연천세계캠핑체험존
 DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
  .kr/pub/wcz_guide.do\n여는 날은 바뀔 수 있어요. 공식 안내

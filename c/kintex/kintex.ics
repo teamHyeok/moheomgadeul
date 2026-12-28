@@ -3,21 +3,242 @@ VERSION:2.0
 PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:킨텍스캠핑장
-BEGIN:VTIMEZONE
-TZID:Asia/Seoul
-BEGIN:STANDARD
-DTSTART:19700101T000000
-TZOFFSETFROM:+0900
-TZOFFSETTO:+0900
-TZNAME:KST
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
-UID:kintex-open-every@camping.gadeul
+UID:kintex-open-shift-20270110@camping.gadeul
 DTSTAMP:20261225T000000Z
-DTSTART;TZID=Asia/Seoul:20270111T100000
-DTEND;TZID=Asia/Seoul:20270111T103000
-RRULE:FREQ=MONTHLY;BYMONTHDAY=10
+DTSTART:20270111T010000Z
+DTEND:20270111T013000Z
+SUMMARY:예약 시작: 킨텍스캠핑장
+DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
+ .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/kintex/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 킨텍스캠핑장
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 킨텍스캠핑장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kintex-open-shift-20270210@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270210T010000Z
+DTEND:20270210T013000Z
+SUMMARY:예약 시작: 킨텍스캠핑장
+DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
+ .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/kintex/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 킨텍스캠핑장
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 킨텍스캠핑장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kintex-open-shift-20270310@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270310T010000Z
+DTEND:20270310T013000Z
+SUMMARY:예약 시작: 킨텍스캠핑장
+DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
+ .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/kintex/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 킨텍스캠핑장
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 킨텍스캠핑장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kintex-open-shift-20270410@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270412T010000Z
+DTEND:20270412T013000Z
+SUMMARY:예약 시작: 킨텍스캠핑장
+DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
+ .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/kintex/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 킨텍스캠핑장
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 킨텍스캠핑장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kintex-open-shift-20270510@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270510T010000Z
+DTEND:20270510T013000Z
+SUMMARY:예약 시작: 킨텍스캠핑장
+DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
+ .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/kintex/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 킨텍스캠핑장
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 킨텍스캠핑장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kintex-open-shift-20270610@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270610T010000Z
+DTEND:20270610T013000Z
+SUMMARY:예약 시작: 킨텍스캠핑장
+DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
+ .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/kintex/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 킨텍스캠핑장
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 킨텍스캠핑장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kintex-open-shift-20270710@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270712T010000Z
+DTEND:20270712T013000Z
+SUMMARY:예약 시작: 킨텍스캠핑장
+DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
+ .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/kintex/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 킨텍스캠핑장
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 킨텍스캠핑장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kintex-open-shift-20270810@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270810T010000Z
+DTEND:20270810T013000Z
+SUMMARY:예약 시작: 킨텍스캠핑장
+DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
+ .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/kintex/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 킨텍스캠핑장
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 킨텍스캠핑장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kintex-open-shift-20270910@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270910T010000Z
+DTEND:20270910T013000Z
+SUMMARY:예약 시작: 킨텍스캠핑장
+DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
+ .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/kintex/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 킨텍스캠핑장
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 킨텍스캠핑장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kintex-open-shift-20271010@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20271012T010000Z
+DTEND:20271012T013000Z
+SUMMARY:예약 시작: 킨텍스캠핑장
+DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
+ .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/kintex/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 킨텍스캠핑장
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 킨텍스캠핑장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kintex-open-shift-20271110@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20271110T010000Z
+DTEND:20271110T013000Z
+SUMMARY:예약 시작: 킨텍스캠핑장
+DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
+ .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/kintex/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 킨텍스캠핑장
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 킨텍스캠핑장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kintex-open-shift-20271210@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20271210T010000Z
+DTEND:20271210T013000Z
 SUMMARY:예약 시작: 킨텍스캠핑장
 DESCRIPTION:매월 10일 오전 10시\, 다음 달분\nhttps://www.gys.or
  .kr/subpage/index/274\n여는 날은 바뀔 수 있어요. 공식 안내

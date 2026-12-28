@@ -2,7 +2,7 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
-X-WR-CALNAME:모험가들 서울 캠핑장 예약
+X-WR-CALNAME:모험가들 서울 캠핑장 예약일과 가격
 BEGIN:VTIMEZONE
 TZID:Asia/Seoul
 BEGIN:STANDARD
@@ -64,11 +64,10 @@ DESCRIPTION:매월 10일 오후 1시\, 다음 달분\nhttps://camp.xticke
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:cheonwangsan-open-every@camping.gadeul
+UID:cheonwangsan-open-shift-20270112@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270112T110000
-DTEND;TZID=Asia/Seoul:20270112T113000
-RRULE:FREQ=MONTHLY;BYMONTHDAY=12
+DTSTART:20270112T020000Z
+DTEND:20270112T023000Z
 SUMMARY:예약 시작: 천왕산가족캠핑장
 DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
  go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
@@ -79,14 +78,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nanji-open-every@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270115T090000
-DTEND;TZID=Asia/Seoul:20270115T093000
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
 RRULE:FREQ=MONTHLY;BYMONTHDAY=15
 SUMMARY:예약 시작: 난지캠핑장
 DESCRIPTION:매월 15일 오후\, 다음 달분\nhttps://yeyak.seoul.go.k
  r/web/search/selectPageListDetailSearchImg.do?code=T500&dCode=T502\n여
  는 날은 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
- 리한 쪽: https://moheomgadeul.com/c/nanji/
+ 리한 쪽: https://moheomgadeul.com/c/nanji/\n정확한 시각은 공
+ 식 안내에서 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -103,16 +103,231 @@ DESCRIPTION:매월 5일 오전 10시\, 다음 달분\nhttps://camp.xticke
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:noeul-open-every@camping.gadeul
+UID:cheonwangsan-open-shift-20270212@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270315T140000
-DTEND;TZID=Asia/Seoul:20270315T143000
-RRULE:FREQ=MONTHLY;BYMONTH=3,4,5,6,7,8,9,10;BYMONTHDAY=15
+DTSTART:20270212T020000Z
+DTEND:20270212T023000Z
+SUMMARY:예약 시작: 천왕산가족캠핑장
+DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
+ go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/cheonwangsan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cheonwangsan-open-shift-20270312@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270312T020000Z
+DTEND:20270312T023000Z
+SUMMARY:예약 시작: 천왕산가족캠핑장
+DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
+ go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/cheonwangsan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:noeul-open-shift-20270315@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270315T050000Z
+DTEND:20270315T053000Z
 SUMMARY:예약 시작: 노을캠핑장
 DESCRIPTION:매월 15일 오후 2시\, 다음 달분\nhttps://www.seoul.g
  o.kr/storyw/campingjang/noel.do\n여는 날은 바뀔 수 있어요. 공
  식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/
  c/noeul/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cheonwangsan-open-shift-20270412@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270412T020000Z
+DTEND:20270412T023000Z
+SUMMARY:예약 시작: 천왕산가족캠핑장
+DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
+ go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/cheonwangsan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:noeul-open-shift-20270415@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270415T050000Z
+DTEND:20270415T053000Z
+SUMMARY:예약 시작: 노을캠핑장
+DESCRIPTION:매월 15일 오후 2시\, 다음 달분\nhttps://www.seoul.g
+ o.kr/storyw/campingjang/noel.do\n여는 날은 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/
+ c/noeul/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cheonwangsan-open-shift-20270512@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270512T020000Z
+DTEND:20270512T023000Z
+SUMMARY:예약 시작: 천왕산가족캠핑장
+DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
+ go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/cheonwangsan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:noeul-open-shift-20270515@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270517T050000Z
+DTEND:20270517T053000Z
+SUMMARY:예약 시작: 노을캠핑장
+DESCRIPTION:매월 15일 오후 2시\, 다음 달분\nhttps://www.seoul.g
+ o.kr/storyw/campingjang/noel.do\n여는 날은 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/
+ c/noeul/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cheonwangsan-open-shift-20270612@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270614T020000Z
+DTEND:20270614T023000Z
+SUMMARY:예약 시작: 천왕산가족캠핑장
+DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
+ go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/cheonwangsan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:noeul-open-shift-20270615@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270615T050000Z
+DTEND:20270615T053000Z
+SUMMARY:예약 시작: 노을캠핑장
+DESCRIPTION:매월 15일 오후 2시\, 다음 달분\nhttps://www.seoul.g
+ o.kr/storyw/campingjang/noel.do\n여는 날은 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/
+ c/noeul/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cheonwangsan-open-shift-20270712@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270712T020000Z
+DTEND:20270712T023000Z
+SUMMARY:예약 시작: 천왕산가족캠핑장
+DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
+ go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/cheonwangsan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:noeul-open-shift-20270715@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270715T050000Z
+DTEND:20270715T053000Z
+SUMMARY:예약 시작: 노을캠핑장
+DESCRIPTION:매월 15일 오후 2시\, 다음 달분\nhttps://www.seoul.g
+ o.kr/storyw/campingjang/noel.do\n여는 날은 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/
+ c/noeul/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cheonwangsan-open-shift-20270812@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270812T020000Z
+DTEND:20270812T023000Z
+SUMMARY:예약 시작: 천왕산가족캠핑장
+DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
+ go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/cheonwangsan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:noeul-open-shift-20270815@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270817T050000Z
+DTEND:20270817T053000Z
+SUMMARY:예약 시작: 노을캠핑장
+DESCRIPTION:매월 15일 오후 2시\, 다음 달분\nhttps://www.seoul.g
+ o.kr/storyw/campingjang/noel.do\n여는 날은 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/
+ c/noeul/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cheonwangsan-open-shift-20270912@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270913T020000Z
+DTEND:20270913T023000Z
+SUMMARY:예약 시작: 천왕산가족캠핑장
+DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
+ go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/cheonwangsan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:noeul-open-shift-20270915@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20270917T050000Z
+DTEND:20270917T053000Z
+SUMMARY:예약 시작: 노을캠핑장
+DESCRIPTION:매월 15일 오후 2시\, 다음 달분\nhttps://www.seoul.g
+ o.kr/storyw/campingjang/noel.do\n여는 날은 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/
+ c/noeul/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cheonwangsan-open-shift-20271012@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20271012T020000Z
+DTEND:20271012T023000Z
+SUMMARY:예약 시작: 천왕산가족캠핑장
+DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
+ go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/cheonwangsan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:noeul-open-shift-20271015@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20271015T050000Z
+DTEND:20271015T053000Z
+SUMMARY:예약 시작: 노을캠핑장
+DESCRIPTION:매월 15일 오후 2시\, 다음 달분\nhttps://www.seoul.g
+ o.kr/storyw/campingjang/noel.do\n여는 날은 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/
+ c/noeul/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cheonwangsan-open-shift-20271112@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20271112T020000Z
+DTEND:20271112T023000Z
+SUMMARY:예약 시작: 천왕산가족캠핑장
+DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
+ go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/cheonwangsan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cheonwangsan-open-shift-20271212@camping.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART:20271213T020000Z
+DTEND:20271213T023000Z
+SUMMARY:예약 시작: 천왕산가족캠핑장
+DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
+ go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/cheonwangsan/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

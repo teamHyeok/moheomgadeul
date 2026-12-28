@@ -15,19 +15,19 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:topyeong-open-every@camping.gadeul
 DTSTAMP:20261225T000000Z
-DTSTART;TZID=Asia/Seoul:20270111T090000
-DTEND;TZID=Asia/Seoul:20270111T093000
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
 RRULE:FREQ=MONTHLY;BYMONTHDAY=11
 SUMMARY:예약 시작: 구리토평가족캠핑장
 DESCRIPTION:매월 11일\, 다음 달분\nhttps://guriuc.or.kr/cmsManage/
  contents.do?cmsSeq=107\n여는 날은 바뀔 수 있어요. 공식 안
  내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/topye
- ong/
+ ong/\n정확한 시각은 공식 안내에서 확인하세요.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:예약 시작: 구리토평가족캠핑장
-TRIGGER:PT0M
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

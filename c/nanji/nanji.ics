@@ -15,19 +15,20 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:nanji-open-every@camping.gadeul
 DTSTAMP:20261225T000000Z
-DTSTART;TZID=Asia/Seoul:20270115T090000
-DTEND;TZID=Asia/Seoul:20270115T093000
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
 RRULE:FREQ=MONTHLY;BYMONTHDAY=15
 SUMMARY:예약 시작: 난지캠핑장
 DESCRIPTION:매월 15일 오후\, 다음 달분\nhttps://yeyak.seoul.go.k
  r/web/search/selectPageListDetailSearchImg.do?code=T500&dCode=T502\n여
  는 날은 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
- 리한 쪽: https://moheomgadeul.com/c/nanji/
+ 리한 쪽: https://moheomgadeul.com/c/nanji/\n정확한 시각은 공
+ 식 안내에서 확인하세요.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:예약 시작: 난지캠핑장
-TRIGGER:PT0M
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

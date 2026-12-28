@@ -3,21 +3,253 @@ VERSION:2.0
 PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:천왕산가족캠핑장
-BEGIN:VTIMEZONE
-TZID:Asia/Seoul
-BEGIN:STANDARD
-DTSTART:19700101T000000
-TZOFFSETFROM:+0900
-TZOFFSETTO:+0900
-TZNAME:KST
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
-UID:cheonwangsan-open-every@camping.gadeul
+UID:cheonwangsan-open-shift-20270112@camping.gadeul
 DTSTAMP:20261225T000000Z
-DTSTART;TZID=Asia/Seoul:20270112T110000
-DTEND;TZID=Asia/Seoul:20270112T113000
-RRULE:FREQ=MONTHLY;BYMONTHDAY=12
+DTSTART:20270112T020000Z
+DTEND:20270112T023000Z
+SUMMARY:예약 시작: 천왕산가족캠핑장
+DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
+ go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/cheonwangsan/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 천왕산가족캠핑장
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 천왕산가족캠핑장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cheonwangsan-open-shift-20270212@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270212T020000Z
+DTEND:20270212T023000Z
+SUMMARY:예약 시작: 천왕산가족캠핑장
+DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
+ go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/cheonwangsan/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 천왕산가족캠핑장
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 천왕산가족캠핑장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cheonwangsan-open-shift-20270312@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270312T020000Z
+DTEND:20270312T023000Z
+SUMMARY:예약 시작: 천왕산가족캠핑장
+DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
+ go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/cheonwangsan/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 천왕산가족캠핑장
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 천왕산가족캠핑장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cheonwangsan-open-shift-20270412@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270412T020000Z
+DTEND:20270412T023000Z
+SUMMARY:예약 시작: 천왕산가족캠핑장
+DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
+ go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/cheonwangsan/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 천왕산가족캠핑장
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 천왕산가족캠핑장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cheonwangsan-open-shift-20270512@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270512T020000Z
+DTEND:20270512T023000Z
+SUMMARY:예약 시작: 천왕산가족캠핑장
+DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
+ go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/cheonwangsan/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 천왕산가족캠핑장
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 천왕산가족캠핑장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cheonwangsan-open-shift-20270612@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270614T020000Z
+DTEND:20270614T023000Z
+SUMMARY:예약 시작: 천왕산가족캠핑장
+DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
+ go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/cheonwangsan/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 천왕산가족캠핑장
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 천왕산가족캠핑장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cheonwangsan-open-shift-20270712@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270712T020000Z
+DTEND:20270712T023000Z
+SUMMARY:예약 시작: 천왕산가족캠핑장
+DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
+ go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/cheonwangsan/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 천왕산가족캠핑장
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 천왕산가족캠핑장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cheonwangsan-open-shift-20270812@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270812T020000Z
+DTEND:20270812T023000Z
+SUMMARY:예약 시작: 천왕산가족캠핑장
+DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
+ go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/cheonwangsan/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 천왕산가족캠핑장
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 천왕산가족캠핑장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cheonwangsan-open-shift-20270912@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270913T020000Z
+DTEND:20270913T023000Z
+SUMMARY:예약 시작: 천왕산가족캠핑장
+DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
+ go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/cheonwangsan/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 천왕산가족캠핑장
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 천왕산가족캠핑장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cheonwangsan-open-shift-20271012@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20271012T020000Z
+DTEND:20271012T023000Z
+SUMMARY:예약 시작: 천왕산가족캠핑장
+DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
+ go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/cheonwangsan/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 천왕산가족캠핑장
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 천왕산가족캠핑장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cheonwangsan-open-shift-20271112@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20271112T020000Z
+DTEND:20271112T023000Z
+SUMMARY:예약 시작: 천왕산가족캠핑장
+DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
+ go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/cheonwangsan/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 천왕산가족캠핑장
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:예약 시작: 천왕산가족캠핑장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cheonwangsan-open-shift-20271212@camping.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20271213T020000Z
+DTEND:20271213T023000Z
 SUMMARY:예약 시작: 천왕산가족캠핑장
 DESCRIPTION:매월 12일 오전 11시\, 다음 달분\nhttps://www.seoul.
  go.kr/storyw/campingjang/cheonwang.do\n여는 날은 바뀔 수 있어

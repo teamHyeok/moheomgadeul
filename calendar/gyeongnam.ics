@@ -2,7 +2,7 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
-X-WR-CALNAME:모험가들 경남 캠핑장 예약
+X-WR-CALNAME:모험가들 경남 캠핑장 예약일과 가격
 BEGIN:VTIMEZONE
 TZID:Asia/Seoul
 BEGIN:STANDARD
@@ -104,9 +104,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hwangsan-close-every@camping.gadeul
 DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270109T090000
-DTEND;TZID=Asia/Seoul:20270109T093000
-RRULE:FREQ=MONTHLY;BYMONTHDAY=9
+DTSTART;TZID=Asia/Seoul:20270110T000000
+DTEND;TZID=Asia/Seoul:20270110T003000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=10
 SUMMARY:예약 마감: 황산캠핑장
 DESCRIPTION:매월 6~9일 추첨\, 다음 달분\nhttps://www.yssisul.or.
  kr/stms/hs\n날짜는 바뀔 수 있어요. 공식 안내를 확인하
@@ -136,31 +136,6 @@ DESCRIPTION:매월 1일 오전 9시\, 다음 달분\nhttps://www.foresttr
  ip.go.kr/indvz/main.do?hmpgId=ID02030115\n여는 날은 바뀔 수 있
  어요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheom
  gadeul.com/c/doraejae/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:hwangmaesan-open-every@camping.gadeul
-DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270208T090000
-DTEND;TZID=Asia/Seoul:20270208T093000
-RRULE:FREQ=MONTHLY;BYMONTH=2,3,4,5,6,7,8,9,10;BYMONTHDAY=8
-SUMMARY:예약 시작: 황매산 숲속야영장
-DESCRIPTION:매월 8~12일 추첨\, 다음 달분\nhttps://www.hc.go.kr/0
- 9464/09499/09500.web\n여는 날은 바뀔 수 있어요. 공식 안내
- 를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/hwangmae
- san/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:hwangmaesan-close-every@camping.gadeul
-DTSTAMP:20261226T000000Z
-DTSTART;TZID=Asia/Seoul:20270212T090000
-DTEND;TZID=Asia/Seoul:20270212T093000
-RRULE:FREQ=MONTHLY;BYMONTH=2,3,4,5,6,7,8,9,10;BYMONTHDAY=12
-SUMMARY:예약 마감: 황매산 숲속야영장
-DESCRIPTION:매월 8~12일 추첨\, 다음 달분\nhttps://www.hc.go.kr/0
- 9464/09499/09500.web\n날짜는 바뀔 수 있어요. 공식 안내를 
- 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/hwangmaesan/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
