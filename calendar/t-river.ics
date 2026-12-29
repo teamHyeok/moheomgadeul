@@ -13,19 +13,6 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:gokgyocheon-open-every@camping.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Asia/Seoul:20261228T100000
-DTEND;TZID=Asia/Seoul:20261228T103000
-RRULE:FREQ=WEEKLY;BYDAY=MO
-SUMMARY:예약 시작: 아산 곡교천야영장
-DESCRIPTION:월요일 오전 10시\, 4주 뒤 한 주분\nhttps://camping
- .asanfmc.or.kr/main/index.php?m_cd=11\n여는 날은 바뀔 수 있어
- 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
- eul.com/c/gokgyocheon/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:gwanggyo-open-every@camping.gadeul
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Asia/Seoul:20270101T110000
@@ -171,6 +158,19 @@ DESCRIPTION:매월 1일 오전 11시\, 다음 달분\nhttps://www.yccs.or
  .kr/pub/hantan_payguide.do\n여는 날은 바뀔 수 있어요. 공식 
  안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/ha
  ntangang/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gokgyocheon-open-every@camping.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=Asia/Seoul:20270104T100000
+DTEND;TZID=Asia/Seoul:20270104T103000
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:예약 시작: 아산 곡교천야영장
+DESCRIPTION:월요일 오전 10시\, 4주 뒤 한 주분\nhttps://camping
+ .asanfmc.or.kr/main/index.php?m_cd=11\n여는 날은 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgad
+ eul.com/c/gokgyocheon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
