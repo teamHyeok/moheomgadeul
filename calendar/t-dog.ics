@@ -14,33 +14,6 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:national-forest-weekday-open-every@camping.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Asia/Seoul:20261230T090000
-DTEND;TZID=Asia/Seoul:20261230T093000
-RRULE:FREQ=WEEKLY;BYDAY=WE
-SUMMARY:예약 시작: 국립자연휴양림 주중 선착순
-DESCRIPTION:수요일 오전 9시\, 6주 뒤까지\nhttps://www.foresttri
- p.go.kr/pot/cc/nm/selectNticBbrssDtlView.do?twbbsId=281302&bbrssMsterId=
- BBRSSMSTER_00000001&hmpgId=FRIP&menuId=004001\n여는 날은 바뀔 수 
- 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://moh
- eomgadeul.com/c/national-forest-weekday/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:hwacheon-forest-open-every@camping.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Asia/Seoul:20261230T090000
-DTEND;TZID=Asia/Seoul:20261230T093000
-RRULE:FREQ=WEEKLY;BYDAY=WE
-SUMMARY:예약 시작: 국립화천숲속야영장
-DESCRIPTION:주말 추첨\, 주중 수요일 9시\nhttps://www.foresttrip
- .go.kr/indvz/main.do?hmpgId=0116\n여는 날은 바뀔 수 있어요. 
- 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.c
- om/c/hwacheon-forest/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jangho-open-every@camping.gadeul
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Asia/Seoul:20270101T090000
@@ -85,7 +58,7 @@ DTSTAMP:20261228T000000Z
 DTSTART;TZID=Asia/Seoul:20270101T090000
 DTEND;TZID=Asia/Seoul:20270101T093000
 RRULE:FREQ=MONTHLY;BYMONTHDAY=1
-SUMMARY:예약 시작: 화명오토캠핑장
+SUMMARY:다음 달 숙박분 추첨 신청 시작: 화명오토캠핑장
 DESCRIPTION:매월 1~3일 추첨\, 다음 달분\nhttps://www.hwamyungcam
  ping.com/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
  하세요.\n정리한 쪽: https://moheomgadeul.com/c/hwamyung/
@@ -159,7 +132,7 @@ DTSTAMP:20261228T000000Z
 DTSTART;TZID=Asia/Seoul:20270103T090000
 DTEND;TZID=Asia/Seoul:20270103T093000
 RRULE:FREQ=MONTHLY;BYMONTHDAY=3
-SUMMARY:예약 마감: 화명오토캠핑장
+SUMMARY:다음 달 숙박분 추첨 신청 마감: 화명오토캠핑장
 DESCRIPTION:매월 1~3일 추첨\, 다음 달분\nhttps://www.hwamyungcam
  ping.com/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
  요.\n정리한 쪽: https://moheomgadeul.com/c/hwamyung/
@@ -213,6 +186,33 @@ SUMMARY:남은 자리 예약: 삼락생태공원 오토캠핑장
 DESCRIPTION:매월 1~3일 추첨\, 다음 달분\nhttps://www.nakdongcamp
  ing.com/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
  요.\n정리한 쪽: https://moheomgadeul.com/c/samnak/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:national-forest-weekday-open-every@camping.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=Asia/Seoul:20270106T090000
+DTEND;TZID=Asia/Seoul:20270106T093000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:예약 시작: 국립자연휴양림 주중 선착순
+DESCRIPTION:수요일 오전 9시\, 6주 뒤까지\nhttps://www.foresttri
+ p.go.kr/pot/cc/nm/selectNticBbrssDtlView.do?twbbsId=281302&bbrssMsterId=
+ BBRSSMSTER_00000001&hmpgId=FRIP&menuId=004001\n여는 날은 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://moh
+ eomgadeul.com/c/national-forest-weekday/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hwacheon-forest-open-every@camping.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=Asia/Seoul:20270106T090000
+DTEND;TZID=Asia/Seoul:20270106T093000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:예약 시작: 국립화천숲속야영장
+DESCRIPTION:주말 추첨\, 주중 수요일 9시\nhttps://www.foresttrip
+ .go.kr/indvz/main.do?hmpgId=0116\n여는 날은 바뀔 수 있어요. 
+ 공식 안내를 확인하세요.\n정리한 쪽: https://moheomgadeul.c
+ om/c/hwacheon-forest/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
