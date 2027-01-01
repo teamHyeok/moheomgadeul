@@ -14,6 +14,30 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:hwamyung-open-every@camping.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=Asia/Seoul:20270101T090000
+DTEND;TZID=Asia/Seoul:20270101T093000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+SUMMARY:다음 달 숙박분 추첨 신청 시작: 화명오토캠핑장
+DESCRIPTION:매월 1~3일 추첨\, 다음 달분\nhttps://www.hwamyungcam
+ ping.com/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.\n정리한 쪽: https://moheomgadeul.com/c/hwamyung/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:samnak-open-every@camping.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=Asia/Seoul:20270101T110000
+DTEND;TZID=Asia/Seoul:20270101T113000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+SUMMARY:예약 시작: 삼락생태공원 오토캠핑장
+DESCRIPTION:매월 1~3일 추첨\, 다음 달분\nhttps://www.nakdongcamp
+ ing.com/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인하
+ 세요.\n정리한 쪽: https://moheomgadeul.com/c/samnak/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jangho-open-every@camping.gadeul
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Asia/Seoul:20270101T090000
@@ -50,30 +74,6 @@ DESCRIPTION:매월 1일\, 다음 달분\nhttps://munam.cheongju.go.kr/res
  ervation/reserve.jsp\n여는 날은 바뀔 수 있어요. 공식 안내
  를 확인하세요.\n정리한 쪽: https://moheomgadeul.com/c/munam/\n
  정확한 시각은 공식 안내에서 확인하세요.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:hwamyung-open-every@camping.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Asia/Seoul:20270101T090000
-DTEND;TZID=Asia/Seoul:20270101T093000
-RRULE:FREQ=MONTHLY;BYMONTHDAY=1
-SUMMARY:다음 달 숙박분 추첨 신청 시작: 화명오토캠핑장
-DESCRIPTION:매월 1~3일 추첨\, 다음 달분\nhttps://www.hwamyungcam
- ping.com/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인
- 하세요.\n정리한 쪽: https://moheomgadeul.com/c/hwamyung/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:samnak-open-every@camping.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Asia/Seoul:20270101T110000
-DTEND;TZID=Asia/Seoul:20270101T113000
-RRULE:FREQ=MONTHLY;BYMONTHDAY=1
-SUMMARY:예약 시작: 삼락생태공원 오토캠핑장
-DESCRIPTION:매월 1~3일 추첨\, 다음 달분\nhttps://www.nakdongcamp
- ing.com/\n여는 날은 바뀔 수 있어요. 공식 안내를 확인하
- 세요.\n정리한 쪽: https://moheomgadeul.com/c/samnak/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
